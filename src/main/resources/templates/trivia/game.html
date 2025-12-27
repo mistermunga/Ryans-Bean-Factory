@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Trivia Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 1.8em;
+            font-weight: 400;
+            letter-spacing: -0.5px;
+        }
+
+        .score {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        .game-modes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .mode-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .mode-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .mode-card h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .mode-card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .game-area {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            display: none;
+        }
+
+        .game-area.active {
+            display: block;
+        }
+
+        .question {
+            font-size: 1.3em;
+            color: #333;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .options {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .option {
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+            font-size: 1.1em;
+        }
+
+        .option:hover {
+            border-color: #667eea;
+            background: #f8f9ff;
+            transform: translateX(5px);
+        }
+
+        .option.correct {
+            border-color: #4caf50;
+            background: #e8f5e9;
+        }
+
+        .option.wrong {
+            border-color: #f44336;
+            background: #ffebee;
+        }
+
+        .arrange-item {
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            cursor: grab;
+            background: white;
+            transition: all 0.3s;
+        }
+
+        .arrange-item:hover {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+
+        .arrange-item.dragging {
+            opacity: 0.5;
+            cursor: grabbing;
+        }
+
+        button {
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-right: 10px;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        button.secondary {
+            background: #6c757d;
+        }
+
+        .message {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .message.success {
+            background: #e8f5e9;
+            color: #2e7d32;
+            border: 1px solid #a5d6a7;
+        }
+
+        .message.error {
+            background: #ffebee;
+            color: #c62828;
+            border: 1px solid #ef9a9a;
+        }
+
+        .link {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 0.9em;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .link:hover {
+            text-decoration: underline;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+
+        .back-button {
+            margin-bottom: 20px;
+        }
+
+        .controls {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>History Trivia</h1>
+        <div class="score">Score: <span id="score" th:text="${score}">0</span></div>
+    </header>
+
+    <div id="loading" class="loading" th:unless="${eventsLoaded}">
+        <h2>Loading historical events...</h2>
+        <p>Please wait while we prepare your trivia questions.</p>
+    </div>
+
+    <div id="menuArea" th:if="${eventsLoaded}">
+        <div class="game-modes">
+            <div class="mode-card" onclick="startGuessYear()">
+                <h2>Guess the Year</h2>
+                <p>Test your knowledge of when historical events occurred. Choose from multiple options!</p>
+            </div>
+            <div class="mode-card" onclick="startArrange()">
+                <h2>Arrange Chronologically</h2>
+                <p>Put historical events in the correct order. Drag and drop to arrange!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="guessYearArea" class="game-area">
+        <button class="secondary back-button" onclick="backToMenu()">← Back to Menu</button>
+        <div id="guessMessage"></div>
+        <div id="guessQuestion" class="question"></div>
+        <div id="guessOptions" class="options"></div>
+        <div id="guessLink"></div>
+        <div class="controls">
+            <button onclick="loadGuessQuestion()">Next Question</button>
+            <label for="guessEventType" style="margin-left: 20px; color: #666;">Type: </label>
+            <select id="guessEventType" style="padding: 8px; border: 2px solid #e0e0e0; border-radius: 5px; cursor: pointer;">
+                <option value="ALL">All Mixed</option>
+                <option value="EVENT">Events Only</option>
+                <option value="BIRTH">Births Only</option>
+                <option value="DEATH">Deaths Only</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="arrangeArea" class="game-area">
+        <button class="secondary back-button" onclick="backToMenu()">← Back to Menu</button>
+        <div id="arrangeMessage"></div>
+        <div class="question">Arrange these events in chronological order (drag to reorder):</div>
+        <div id="arrangeItems"></div>
+        <div class="controls">
+            <button onclick="checkArrangement()">Check Answer</button>
+            <button onclick="loadArrangeQuestion()">New Question</button>
+            <label for="eventCount" style="margin-left: 20px; color: #666;">Events: </label>
+            <input type="number" id="eventCount" min="3" max="8" value="4" style="width: 60px; padding: 8px; border: 2px solid #e0e0e0; border-radius: 5px;">
+            <label for="eventType" style="margin-left: 20px; color: #666;">Type: </label>
+            <select id="eventType" style="padding: 8px; border: 2px solid #e0e0e0; border-radius: 5px; cursor: pointer;">
+                <option value="ALL">All Mixed</option>
+                <option value="EVENT">Events Only</option>
+                <option value="BIRTH">Births Only</option>
+                <option value="DEATH">Deaths Only</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+<script>
+    let currentQuestion = null;
+    let currentArrangeQuestion = null;
+
+    function updateScore(newScore) {
+        document.getElementById('score').textContent = newScore;
+    }
+
+    function showArea(areaId) {
+        document.getElementById('menuArea').style.display = 'none';
+        document.getElementById('guessYearArea').classList.remove('active');
+        document.getElementById('arrangeArea').classList.remove('active');
+        document.getElementById(areaId).classList.add('active');
+    }
+
+    function backToMenu() {
+        document.getElementById('menuArea').style.display = 'grid';
+        document.getElementById('guessYearArea').classList.remove('active');
+        document.getElementById('arrangeArea').classList.remove('active');
+        clearMessages();
+    }
+
+    function clearMessages() {
+        document.getElementById('guessMessage').innerHTML = '';
+        document.getElementById('arrangeMessage').innerHTML = '';
+    }
+
+    async function startGuessYear() {
+        showArea('guessYearArea');
+        await loadGuessQuestion();
+    }
+
+    async function loadGuessQuestion() {
+        clearMessages();
+        const type = document.getElementById('guessEventType').value;
+        document.getElementById('guessOptions').innerHTML = '<p>Loading...</p>';
+
+        const response = await fetch(`/trivia/api/guess-the-year?type=${type}`);
+        const data = await response.json();
+
+        if (data.error) {
+            document.getElementById('guessOptions').innerHTML = `<div class="message error">${data.error}</div>`;
+            return;
+        }
+
+        currentQuestion = data;
+        document.getElementById('guessQuestion').textContent = data.question;
+        document.getElementById('guessLink').innerHTML = `<a href="${data.link}" target="_blank" class="link">Learn more →</a>`;
+
+        const optionsHtml = data.options.map(option =>
+            `<div class="option" onclick="selectYear(${option})">${option}</div>`
+        ).join('');
+
+        document.getElementById('guessOptions').innerHTML = optionsHtml;
+    }
+
+    async function selectYear(guess) {
+        const options = document.querySelectorAll('#guessOptions .option');
+        options.forEach(opt => opt.style.pointerEvents = 'none');
+
+        const response = await fetch(`/trivia/api/guess-the-year/check?guess=${guess}`, {
+            method: 'POST'
+        });
+        const data = await response.json();
+
+        const messageDiv = document.getElementById('guessMessage');
+        messageDiv.innerHTML = `<div class="message ${data.correct ? 'success' : 'error'}">${data.message}</div>`;
+
+        options.forEach(opt => {
+            if (parseInt(opt.textContent) === guess) {
+                opt.classList.add(data.correct ? 'correct' : 'wrong');
+            }
+        });
+
+        updateScore(data.score);
+    }
+
+    async function startArrange() {
+        showArea('arrangeArea');
+        await loadArrangeQuestion();
+    }
+
+    async function loadArrangeQuestion() {
+        clearMessages();
+        const count = document.getElementById('eventCount').value;
+        const type = document.getElementById('eventType').value;
+        document.getElementById('arrangeItems').innerHTML = '<p>Loading...</p>';
+
+        const response = await fetch(`/trivia/api/arrange-chronologically?count=${count}&type=${type}`);
+        const data = await response.json();
+
+        if (data.error) {
+            document.getElementById('arrangeItems').innerHTML = `<div class="message error">${data.error}</div>`;
+            return;
+        }
+
+        currentArrangeQuestion = data;
+
+        const itemsHtml = data.events.map(event =>
+            `<div class="arrange-item" draggable="true" data-index="${event.index}">
+                    ${event.content} <span style="color: #999;">(${event.type})</span>
+                </div>`
+        ).join('');
+
+        document.getElementById('arrangeItems').innerHTML = itemsHtml;
+        setupDragAndDrop();
+    }
+
+    function setupDragAndDrop() {
+        const items = document.querySelectorAll('.arrange-item');
+        let draggedItem = null;
+
+        items.forEach(item => {
+            item.addEventListener('dragstart', function() {
+                draggedItem = this;
+                this.classList.add('dragging');
+            });
+
+            item.addEventListener('dragend', function() {
+                this.classList.remove('dragging');
+            });
+
+            item.addEventListener('dragover', function(e) {
+                e.preventDefault();
+                const afterElement = getDragAfterElement(this.parentElement, e.clientY);
+                if (afterElement == null) {
+                    this.parentElement.appendChild(draggedItem);
+                } else {
+                    this.parentElement.insertBefore(draggedItem, afterElement);
+                }
+            });
+        });
+    }
+
+    function getDragAfterElement(container, y) {
+        const draggableElements = [...container.querySelectorAll('.arrange-item:not(.dragging)')];
+
+        return draggableElements.reduce((closest, child) => {
+            const box = child.getBoundingClientRect();
+            const offset = y - box.top - box.height / 2;
+
+            if (offset < 0 && offset > closest.offset) {
+                return { offset: offset, element: child };
+            } else {
+                return closest;
+            }
+        }, { offset: Number.NEGATIVE_INFINITY }).element;
+    }
+
+    async function checkArrangement() {
+        const items = document.querySelectorAll('.arrange-item');
+        const userSequence = Array.from(items).map(item => parseInt(item.dataset.index));
+
+        const response = await fetch('/trivia/api/arrange-chronologically/check', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(userSequence)
+        });
+        const data = await response.json();
+
+        const messageDiv = document.getElementById('arrangeMessage');
+        let messageHtml = `<div class="message ${data.correct ? 'success' : 'error'}">${data.message}</div>`;
+
+        if (!data.correct && data.correctEvents) {
+            messageHtml += '<div style="margin-top: 15px;"><strong>Correct order:</strong><ul style="margin-top: 10px;">';
+            data.correctEvents.forEach(event => {
+                messageHtml += `<li>${event.content} (${event.type})</li>`;
+            });
+            messageHtml += '</ul></div>';
+        }
+
+        messageDiv.innerHTML = messageHtml;
+        updateScore(data.score);
+    }
+
+    // Auto-refresh if events aren't loaded
+    if (!document.getElementById('loading').hidden) {
+        setTimeout(() => location.reload(), 2000);
+    }
+</script>
+</body>
+</html>

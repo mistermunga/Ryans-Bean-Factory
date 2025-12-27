@@ -1,0 +1,418 @@
+EVENT|25|Luoyang is declared capital of the Eastern Han dynasty by Emperor Guangwu of Han|https://en.wikipedia.org/wiki/Eastern_Han_dynasty
+EVENT|176|Emperor Marcus Aurelius grants his son Commodus the rank of Imperator and makes him Supreme Commander of the Roman legions|https://en.wikipedia.org/wiki/Commodus
+EVENT|395|Rufinus, praetorian prefect of the East, is murdered by Gothic mercenaries under Gainas|https://en.wikipedia.org/wiki/Rufinus_(consul)
+EVENT|511|King Clovis I dies at Lutetia and is buried in the Abbey of St Genevieve|https://en.wikipedia.org/wiki/Clovis_I
+EVENT|602|Byzantine Emperor Maurice is forced to watch as the usurper Phocas executes his five sons before Maurice is beheaded himself|https://en.wikipedia.org/wiki/Maurice_(emperor)
+EVENT|1095|Pope Urban II declares the First Crusade at the Council of Clermont|https://en.wikipedia.org/wiki/First_Crusade
+EVENT|1382|Al-Salih Hajji, the last Qalawunid sultan, was deposed by Barquq, ending the Bahri Mamluk period and starting the reign of the Burji Mamluk|https://en.wikipedia.org/wiki/Al-Salih_Hajji
+EVENT|1542|Palace plot of Renyin year: A group of Ming dynasty palace women fail to murder the Jiajing Emperor, and are executed by slow-slicing|https://en.wikipedia.org/wiki/Palace_plot_of_Renyin_year
+EVENT|1727|The foundation stone to the Jerusalem Church in Berlin is laid|https://en.wikipedia.org/wiki/Jerusalem_Church_(Berlin)
+EVENT|1755|An earthquake in northern Morocco devastates the cities of Fes and Meknes|https://en.wikipedia.org/wiki/1755_Meknes_earthquake
+EVENT|1809|The Berners Street hoax is perpetrated by Theodore Hook in the City of Westminster, London|https://en.wikipedia.org/wiki/Berners_Street_hoax
+EVENT|1815|Adoption of the Constitution of the Kingdom of Poland|https://en.wikipedia.org/wiki/Constitution_of_the_Kingdom_of_Poland
+EVENT|1830|Saint Catherine Labouré experiences a Marian apparition|https://en.wikipedia.org/wiki/Catherine_Labouré
+EVENT|1835|James Pratt and John Smith are hanged in London; they are the last two to be executed for sodomy in England|https://en.wikipedia.org/wiki/James_Pratt_and_John_Smith
+EVENT|1839|In Boston, Massachusetts, the American Statistical Association is founded|https://en.wikipedia.org/wiki/American_Statistical_Association
+EVENT|1856|The Coup of 1856 leads to Luxembourg's unilateral adoption of a new, reactionary constitution|https://en.wikipedia.org/wiki/Luxembourg_Coup_of_1856
+EVENT|1863|American Civil War: Confederate cavalry leader John Hunt Morgan and several of his men escape the Ohio Penitentiary and return safely to the South|https://en.wikipedia.org/wiki/John_Hunt_Morgan
+EVENT|1863|American Civil War: Battle of Mine Run: Union forces under General George Meade take up positions against troops led by Confederate General Robert E. Lee|https://en.wikipedia.org/wiki/Battle_of_Mine_Run
+EVENT|1868|American Indian Wars: Battle of Washita River: United States Army Lieutenant Colonel George Armstrong Custer leads an attack on Cheyenne living on reservation land|https://en.wikipedia.org/wiki/Battle_of_Washita_River
+EVENT|1879|War of the Pacific: Battle of Tarapacá: The confrontation between the Chilean Army and the Peruvian Army takes place in Tarapacá|https://en.wikipedia.org/wiki/Battle_of_Tarapacá
+EVENT|1895|At the Swedish–Norwegian Club in Paris, Alfred Nobel signs his last will and testament, setting aside his estate to establish the Nobel Prize after he dies|https://en.wikipedia.org/wiki/Nobel_Prize
+EVENT|1896|Also sprach Zarathustra by Richard Strauss is first performed|https://en.wikipedia.org/wiki/Also_sprach_Zarathustra
+EVENT|1901|The U.S. Army War College is established|https://en.wikipedia.org/wiki/U.S._Army_War_College
+EVENT|1912|Spain declares a protectorate over the north shore of Morocco|https://en.wikipedia.org/wiki/Spanish_protectorate_in_Morocco
+EVENT|1917|P. E. Svinhufvud becomes the chairman of his first senate, technically the first Prime Minister of Finland|https://en.wikipedia.org/wiki/Pehr_Evind_Svinhufvud
+EVENT|1918|The Makhnovshchina is established|https://en.wikipedia.org/wiki/Makhnovshchina
+EVENT|1924|In New York City, the first Macy's Thanksgiving Day Parade is held|https://en.wikipedia.org/wiki/Macy's_Thanksgiving_Day_Parade
+EVENT|1940|In Romania, the ruling Iron Guard fascist party assassinates over 60 of arrested King Carol II of Romania's aides and other political dissidents|https://en.wikipedia.org/wiki/Jilava_massacre
+EVENT|1940|World War II: At the Battle of Cape Spartivento, the Royal Navy engages the Regia Marina in the Mediterranean Sea|https://en.wikipedia.org/wiki/Battle_of_Cape_Spartivento
+EVENT|1942|World War II: At Toulon, the French navy scuttles its ships and submarines to keep them out of Nazi hands|https://en.wikipedia.org/wiki/Scuttling_of_the_French_fleet_in_Toulon
+EVENT|1944|World War II: RAF Fauld explosion: An explosion at a Royal Air Force ammunition dump in Staffordshire kills seventy people|https://en.wikipedia.org/wiki/RAF_Fauld_explosion
+EVENT|1945|CARE is founded to send CARE Packages of food relief to Europe after World War II|https://en.wikipedia.org/wiki/CARE_(relief_agency)
+EVENT|1954|Alger Hiss is released from prison after serving 44 months for perjury|https://en.wikipedia.org/wiki/Alger_Hiss
+EVENT|1965|Vietnam War: The Pentagon tells U.S. President Lyndon B. Johnson that if planned operations are to succeed, the number of American troops in Vietnam has to be increased from 120,000 to 400,000|https://en.wikipedia.org/wiki/Vietnam_War
+EVENT|1968|Penny Ann Early becomes the first woman to play in a major professional men's basketball league, for the Kentucky Colonels in an ABA game against the Los Angeles Stars|https://en.wikipedia.org/wiki/Penny_Ann_Early
+EVENT|1971|The Soviet space program's Mars 2 orbiter releases a descent module. It malfunctions and crashes, but it is the first man-made object to reach the surface of Mars|https://en.wikipedia.org/wiki/Mars_probe_program
+EVENT|1973|Twenty-fifth Amendment: The United States Senate votes 92-3 to confirm Gerald Ford as Vice President of the United States|https://en.wikipedia.org/wiki/Gerald_Ford
+EVENT|1975|The Provisional IRA assassinates Ross McWhirter, after a press conference in which McWhirter had announced a reward for the capture of those responsible for multiple bombings and shootings across England|https://en.wikipedia.org/wiki/Ross_McWhirter
+EVENT|1978|In San Francisco, city mayor George Moscone and openly gay city supervisor Harvey Milk are assassinated by former supervisor Dan White|https://en.wikipedia.org/wiki/Moscone–Milk_assassinations
+EVENT|1978|The Kurdistan Workers' Party (PKK) is founded in the Turkish village of Fis|https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party
+EVENT|1983|Avianca Flight 011: A Boeing 747 crashes near Madrid's Barajas Airport, killing 181|https://en.wikipedia.org/wiki/Avianca_Flight_011
+EVENT|1984|Under the Brussels Agreement signed between the governments of the United Kingdom and Spain, the former agrees to enter into discussions with Spain over Gibraltar, including sovereignty|https://en.wikipedia.org/wiki/Brussels_Agreement,_1984
+EVENT|1989|Avianca Flight 203: A Boeing 727 explodes in mid-air over Colombia, killing all 107 people on board and three people on the ground. The Medellín Cartel claimed responsibility for the attack|https://en.wikipedia.org/wiki/Avianca_Flight_203
+EVENT|1992|For the second time in a year, military forces try to overthrow president Carlos Andrés Pérez in Venezuela|https://en.wikipedia.org/wiki/Carlos_Andrés_Pérez
+EVENT|1997|Twenty-five people are killed in the second Souhane massacre in Algeria|https://en.wikipedia.org/wiki/Souhane_massacre
+EVENT|1999|The centre-left Labour Party takes control of the New Zealand government with leader Helen Clark becoming the first elected female prime minister in New Zealand's history|https://en.wikipedia.org/wiki/Helen_Clark
+EVENT|2001|A hydrogen atmosphere is discovered on the extrasolar planet Osiris by the Hubble Space Telescope, the first atmosphere detected on an extrasolar planet|https://en.wikipedia.org/wiki/Osiris_(planet)
+EVENT|2004|Pope John Paul II returns the relics of Saint John Chrysostom to the Eastern Orthodox Church|https://en.wikipedia.org/wiki/Pope_John_Paul_II
+EVENT|2004|Blackwater 61 crash: A CASA C-212 Aviocar crashes into the Koh-i-Baba mountain range in Afghanistan, killing six|https://en.wikipedia.org/wiki/Blackwater_61_crash
+EVENT|2006|The House of Commons of Canada approves a motion introduced by Prime Minister Stephen Harper recognizing the Québécois as a nation within Canada|https://en.wikipedia.org/wiki/Québécois_nation_motion
+EVENT|2008|XL Airways Germany Flight 888T: An Airbus A320 performing a flight test crashes near the French commune of Canet-en-Roussillon, killing all seven people on board|https://en.wikipedia.org/wiki/XL_Airways_Germany_Flight_888T
+EVENT|2009|Nevsky Express bombing: A bomb explodes on the Nevsky Express train between Moscow and Saint Petersburg, derailing it and causing 28 deaths and 96 injuries|https://en.wikipedia.org/wiki/2009_Nevsky_Express_bombing
+EVENT|2015|An active shooter inside a Planned Parenthood facility in Colorado Springs, Colorado, shoots at least four police officers. One officer later dies. Two civilians are also killed, and six injured. The shooter later surrendered|https://en.wikipedia.org/wiki/Colorado_Springs_Planned_Parenthood_shooting
+EVENT|2020|Iran's top nuclear scientist, Mohsen Fakhrizadeh, is assassinated near Tehran|https://en.wikipedia.org/wiki/Mohsen_Fakhrizadeh
+EVENT|2020|Days after the announcement of its discovery, the Utah monolith is removed by recreationists|https://en.wikipedia.org/wiki/Utah_monolith
+EVENT|2024|Syrian rebel groups led by Hay'at Tahrir al-Sham launch a ground offensive into Syria|https://en.wikipedia.org/wiki/Northwestern_Syria_offensive_(2024)
+BIRTH|111|Antinous, Greek favourite of Hadrian|https://en.wikipedia.org/wiki/Antinous
+BIRTH|1127|Emperor Xiaozong of Song|https://en.wikipedia.org/wiki/Emperor_Xiaozong_of_Song
+BIRTH|1380|King Ferdinand I of Aragon|https://en.wikipedia.org/wiki/Ferdinand_I_of_Aragon
+BIRTH|1422|Gaston IV, Count of Foix, French nobleman|https://en.wikipedia.org/wiki/Gaston_IV,_Count_of_Foix
+BIRTH|1548|Jacopo Mazzoni, Italian philosopher|https://en.wikipedia.org/wiki/Jacopo_Mazzoni
+BIRTH|1558|Mingyi Swa, Crown Prince of Burma|https://en.wikipedia.org/wiki/Mingyi_Swa
+BIRTH|1576|Shimazu Tadatsune, Japanese daimyō|https://en.wikipedia.org/wiki/Shimazu_Tadatsune
+BIRTH|1582|Pierre Dupuy, French historian and scholar|https://en.wikipedia.org/wiki/Pierre_Dupuy_(scholar)
+BIRTH|1586|Sir John Wray, 2nd Baronet, English politicians and Roundheads supporter|https://en.wikipedia.org/wiki/Sir_John_Wray,_2nd_Baronet
+BIRTH|1630|Sigismund Francis, Archduke of Austria|https://en.wikipedia.org/wiki/Sigismund_Francis,_Archduke_of_Austria
+BIRTH|1635|Françoise d'Aubigné, Marquise de Maintenon, second wife of Louis XIV of France|https://en.wikipedia.org/wiki/Françoise_d'Aubigné,_Marquise_de_Maintenon
+BIRTH|1640|Barbara Palmer, 1st Duchess of Cleveland|https://en.wikipedia.org/wiki/Barbara_Palmer,_1st_Duchess_of_Cleveland
+BIRTH|1701|Anders Celsius, Swedish astronomer, physicist, and mathematician|https://en.wikipedia.org/wiki/Anders_Celsius
+BIRTH|1710|Robert Lowth, English bishop and academic|https://en.wikipedia.org/wiki/Robert_Lowth
+BIRTH|1746|Robert R. Livingston, American lawyer and politician, 1st United States Secretary for Foreign Affairs|https://en.wikipedia.org/wiki/Robert_R._Livingston_(chancellor)
+BIRTH|1746|Increase Sumner, American lawyer, jurist, and politician, 5th Governor of Massachusetts|https://en.wikipedia.org/wiki/Increase_Sumner
+BIRTH|1754|Georg Forster, German-Polish ethnologist and journalist|https://en.wikipedia.org/wiki/Georg_Forster
+BIRTH|1759|Franz Krommer, Czech violinist and composer|https://en.wikipedia.org/wiki/Franz_Krommer
+BIRTH|1779|Aimé, duc de Clermont-Tonnerre, French general and politician, French Minister of Defence|https://en.wikipedia.org/wiki/Aimé,_duc_de_Clermont-Tonnerre
+BIRTH|1798|Andries Pretorius, Boer leader after whom Pretoria was named, Prime Minister of the Natalia Republic|https://en.wikipedia.org/wiki/Andries_Pretorius
+BIRTH|1804|Julius Benedict, German-English conductor and composer|https://en.wikipedia.org/wiki/Julius_Benedict
+BIRTH|1809|Fanny Kemble, English actress, playwright, and poet|https://en.wikipedia.org/wiki/Fanny_Kemble
+BIRTH|1814|Charles-François-Frédéric, marquis de Montholon-Sémonville, French politician and diplomat, French ambassador to the United States|https://en.wikipedia.org/wiki/Charles-François-Frédéric,_marquis_de_Montholon-Sémonville
+BIRTH|1820|Rachel Brooks Gleason, fourth woman to earn a medical degree in the United States|https://en.wikipedia.org/wiki/Rachel_Brooks_Gleason
+BIRTH|1823|James Service, Scottish-Australian politician, 12th Premier of Victoria|https://en.wikipedia.org/wiki/James_Service
+BIRTH|1833|Princess Mary Adelaide of Cambridge|https://en.wikipedia.org/wiki/Princess_Mary_Adelaide_of_Cambridge
+BIRTH|1841|Nikoline Harbitz, Norwegian author|https://en.wikipedia.org/wiki/Nikoline_Harbitz
+BIRTH|1843|Cornelius Vanderbilt II, American businessman|https://en.wikipedia.org/wiki/Cornelius_Vanderbilt_II
+BIRTH|1845|Frederic Crowninshield, American artist and author|https://en.wikipedia.org/wiki/Frederic_Crowninshield
+BIRTH|1853|Frank Dicksee, English painter and illustrator|https://en.wikipedia.org/wiki/Frank_Dicksee
+BIRTH|1857|Charles Scott Sherrington, English physiologist, bacteriologist, and pathologist, Nobel Prize laureate|https://en.wikipedia.org/wiki/Charles_Scott_Sherrington
+BIRTH|1859|William Bliss Baker, American painter|https://en.wikipedia.org/wiki/William_Bliss_Baker
+BIRTH|1862|Katherine Sleeper Walden, American environmental activist|https://en.wikipedia.org/wiki/Katherine_Sleeper_Walden
+BIRTH|1865|Janez Evangelist Krek, Slovene priest, journalist, and politician|https://en.wikipedia.org/wiki/Janez_Evangelist_Krek
+BIRTH|1867|Charles Koechlin, French composer and educator|https://en.wikipedia.org/wiki/Charles_Koechlin
+BIRTH|1870|Juho Kusti Paasikivi, Finnish academic and politician, 7th President of Finland|https://en.wikipedia.org/wiki/Juho_Kusti_Paasikivi
+BIRTH|1871|Giovanni Giorgi, Italian physicist and engineer|https://en.wikipedia.org/wiki/Giovanni_Giorgi
+BIRTH|1874|Charles A. Beard, American historian, author, and educator, co-founded The New School|https://en.wikipedia.org/wiki/Charles_A._Beard
+BIRTH|1874|Chaim Weizmann, Belarusian-Israeli chemist and politician, 1st President of Israel|https://en.wikipedia.org/wiki/Chaim_Weizmann
+BIRTH|1875|Julius Lenhart, Austrian gymnast|https://en.wikipedia.org/wiki/Julius_Lenhart
+BIRTH|1877|Katharine Anthony, American biographer|https://en.wikipedia.org/wiki/Katharine_Anthony
+BIRTH|1878|Jatindramohan Bagchi, Indian poet and critic|https://en.wikipedia.org/wiki/Jatindramohan_Bagchi
+BIRTH|1878|Charles Dvorak, American pole vaulter and coach|https://en.wikipedia.org/wiki/Charles_Dvorak
+BIRTH|1885|Daniel Mendaille, French actor|https://en.wikipedia.org/wiki/Daniel_Mendaille
+BIRTH|1885|Liviu Rebreanu, Romanian author and playwright|https://en.wikipedia.org/wiki/Liviu_Rebreanu
+BIRTH|1886|Tsuguharu Foujita, Japanese–French painter and printmaker|https://en.wikipedia.org/wiki/Tsuguharu_Foujita
+BIRTH|1887|Masaharu Homma, Japanese general|https://en.wikipedia.org/wiki/Masaharu_Homma
+BIRTH|1888|Ganesh Vasudev Mavalankar, Indian activist and politician, 1st Speaker of the Lok Sabha|https://en.wikipedia.org/wiki/Ganesh_Vasudev_Mavalankar
+BIRTH|1894|Konosuke Matsushita, Japanese businessman, founded Panasonic|https://en.wikipedia.org/wiki/Konosuke_Matsushita
+BIRTH|1894|Katherine Milhous, American author and illustrator|https://en.wikipedia.org/wiki/Katherine_Milhous
+BIRTH|1894|Amphilochius of Pochayiv, Ukrainian monk and saint|https://en.wikipedia.org/wiki/Amphilochius_of_Pochayiv
+BIRTH|1898|Fredric Warburg, English author and publisher|https://en.wikipedia.org/wiki/Fredric_Warburg
+BIRTH|1900|Jovette Bernier, Canadian journalist, author, and radio show host|https://en.wikipedia.org/wiki/Jovette_Bernier
+BIRTH|1901|Ted Husing, American sportscaster|https://en.wikipedia.org/wiki/Ted_Husing
+BIRTH|1903|Lars Onsager, Norwegian-American chemist and physicist, Nobel Prize laureate|https://en.wikipedia.org/wiki/Lars_Onsager
+BIRTH|1905|Astrid Allwyn, American actress|https://en.wikipedia.org/wiki/Astrid_Allwyn
+BIRTH|1907|Harivansh Rai Bachchan, Indian poet and author|https://en.wikipedia.org/wiki/Harivansh_Rai_Bachchan
+BIRTH|1907|L. Sprague de Camp, American historian and author|https://en.wikipedia.org/wiki/L._Sprague_de_Camp
+BIRTH|1909|James Agee, American novelist, screenwriter, and critic|https://en.wikipedia.org/wiki/James_Agee
+BIRTH|1909|Anatoly Maltsev, Russian mathematician and theorist|https://en.wikipedia.org/wiki/Anatoly_Maltsev
+BIRTH|1911|Fe del Mundo, Filipino pediatrician and educator|https://en.wikipedia.org/wiki/Fe_del_Mundo
+BIRTH|1911|David Merrick, American director and producer|https://en.wikipedia.org/wiki/David_Merrick
+BIRTH|1912|Connie Sawyer, American actress|https://en.wikipedia.org/wiki/Connie_Sawyer
+BIRTH|1916|Chick Hearn, American sportscaster and actor|https://en.wikipedia.org/wiki/Chick_Hearn
+BIRTH|1917|Buffalo Bob Smith, American actor and television host|https://en.wikipedia.org/wiki/Buffalo_Bob_Smith
+BIRTH|1918|Stephen Elliott, American actor|https://en.wikipedia.org/wiki/Stephen_Elliott_(actor)
+BIRTH|1920|Abe Lenstra, Dutch footballer|https://en.wikipedia.org/wiki/Abe_Lenstra
+BIRTH|1920|Buster Merryfield, English actor|https://en.wikipedia.org/wiki/Buster_Merryfield
+BIRTH|1920|Cal Worthington, Automobile dealer and television personality|https://en.wikipedia.org/wiki/Cal_Worthington
+BIRTH|1921|Dora Dougherty Strother, American pilot and academic|https://en.wikipedia.org/wiki/Dora_Dougherty_Strother
+BIRTH|1921|Alexander Dubček, Slovak soldier and politician|https://en.wikipedia.org/wiki/Alexander_Dubček
+BIRTH|1922|Hall Bartlett, American director, producer, and screenwriter|https://en.wikipedia.org/wiki/Hall_Bartlett
+BIRTH|1922|Nicholas Magallanes, American principal dancer and charter member of the New York City Ballet|https://en.wikipedia.org/wiki/Nicholas_Magallanes
+BIRTH|1923|J. Ernest Wilkins Jr., American nuclear scientist, mechanical engineer and mathematician|https://en.wikipedia.org/wiki/J._Ernest_Wilkins_Jr.
+BIRTH|1925|Derroll Adams, American folk singer-songwriter and musician|https://en.wikipedia.org/wiki/Derroll_Adams
+BIRTH|1925|John Maddox, Welsh chemist, physicist, and journalist|https://en.wikipedia.org/wiki/John_Maddox
+BIRTH|1925|Marshall Thompson, American actor, director, and screenwriter|https://en.wikipedia.org/wiki/Marshall_Thompson
+BIRTH|1925|Ernie Wise, English actor, comedian, singer, and screenwriter|https://en.wikipedia.org/wiki/Ernie_Wise
+BIRTH|1926|Chae Myung-shin, South Korean general|https://en.wikipedia.org/wiki/Chae_Myung-shin
+BIRTH|1927|Carlos José Castilho, Brazilian footballer and manager|https://en.wikipedia.org/wiki/Carlos_José_Castilho
+BIRTH|1927|William E. Simon, American soldier and politician, 63rd United States Secretary of the Treasury|https://en.wikipedia.org/wiki/William_E._Simon
+BIRTH|1928|Alekos Alexandrakis, Greek actor and director|https://en.wikipedia.org/wiki/Alekos_Alexandrakis
+BIRTH|1928|Josh Kirby, English painter and illustrator|https://en.wikipedia.org/wiki/Josh_Kirby
+BIRTH|1929|Alan Simpson, English screenwriter and producer|https://en.wikipedia.org/wiki/Alan_Simpson_(scriptwriter)
+BIRTH|1930|Joe DeNardo, American meteorologist|https://en.wikipedia.org/wiki/Joe_DeNardo
+BIRTH|1930|Dick Poole, Australian rugby league player and coach|https://en.wikipedia.org/wiki/Dick_Poole_(rugby_league)
+BIRTH|1930|Rex Shelley, Singaporean engineer and author|https://en.wikipedia.org/wiki/Rex_Shelley
+BIRTH|1932|Benigno Aquino Jr., Filipino journalist and politician|https://en.wikipedia.org/wiki/Benigno_Aquino_Jr.
+BIRTH|1933|Jacques Godbout, Canadian journalist, author, director, and screenwriter|https://en.wikipedia.org/wiki/Jacques_Godbout
+BIRTH|1933|Gordon S. Wood, American historian and academic|https://en.wikipedia.org/wiki/Gordon_S._Wood
+BIRTH|1934|Ammo Baba, Iraqi footballer and manager|https://en.wikipedia.org/wiki/Ammo_Baba
+BIRTH|1934|Al Jackson, Jr., American drummer, songwriter, and producer|https://en.wikipedia.org/wiki/Al_Jackson,_Jr.
+BIRTH|1934|Gilbert Strang, American mathematician and academic|https://en.wikipedia.org/wiki/Gilbert_Strang
+BIRTH|1935|Les Blank, American director and producer|https://en.wikipedia.org/wiki/Les_Blank
+BIRTH|1935|Daniel Charles, French musicologist and philosopher|https://en.wikipedia.org/wiki/Daniel_Charles
+BIRTH|1935|Willie Pastrano, American boxer|https://en.wikipedia.org/wiki/Willie_Pastrano
+BIRTH|1936|Gail Sheehy, American journalist and author|https://en.wikipedia.org/wiki/Gail_Sheehy
+BIRTH|1938|John Ashworth, English biologist and academic|https://en.wikipedia.org/wiki/John_Ashworth_(biologist)
+BIRTH|1938|Apolo Nsibambi, Ugandan academic and politician, Prime Minister of Uganda|https://en.wikipedia.org/wiki/Apolo_Nsibambi
+BIRTH|1939|Dave Giusti, American baseball player and manager|https://en.wikipedia.org/wiki/Dave_Giusti
+BIRTH|1939|Laurent-Désiré Kabila, Congolese politician, President of the Democratic Republic of the Congo|https://en.wikipedia.org/wiki/Laurent-Désiré_Kabila
+BIRTH|1939|Buzz Cason, American singer and songwriter|https://en.wikipedia.org/wiki/Buzz_Cason
+BIRTH|1940|Bruce Lee, American-Chinese actor, martial artist, and screenwriter|https://en.wikipedia.org/wiki/Bruce_Lee
+BIRTH|1941|Henry Carr, American football player and sprinter|https://en.wikipedia.org/wiki/Henry_Carr
+BIRTH|1941|Aimé Jacquet, French footballer, coach, and manager|https://en.wikipedia.org/wiki/Aimé_Jacquet
+BIRTH|1941|Eddie Rabbitt, American singer-songwriter and guitarist|https://en.wikipedia.org/wiki/Eddie_Rabbitt
+BIRTH|1941|Louis van Dijk, Dutch pianist|https://en.wikipedia.org/wiki/Louis_van_Dijk
+BIRTH|1942|Marilyn Hacker, American poet and critic|https://en.wikipedia.org/wiki/Marilyn_Hacker
+BIRTH|1942|Jimi Hendrix, American singer-songwriter, guitarist, and producer|https://en.wikipedia.org/wiki/Jimi_Hendrix
+BIRTH|1943|Nicole Brossard, Canadian author and poet|https://en.wikipedia.org/wiki/Nicole_Brossard
+BIRTH|1943|Jil Sander, German fashion designer|https://en.wikipedia.org/wiki/Jil_Sander
+BIRTH|1944|Mickey Leland, American activist and politician|https://en.wikipedia.org/wiki/Mickey_Leland
+BIRTH|1945|James Avery, American actor|https://en.wikipedia.org/wiki/James_Avery
+BIRTH|1945|Phil Bloom, Dutch model and actress|https://en.wikipedia.org/wiki/Phil_Bloom
+BIRTH|1945|Randy Brecker, American trumpeter and flugelhornist|https://en.wikipedia.org/wiki/Randy_Brecker
+BIRTH|1945|Alain de Cadenet, English race car driver|https://en.wikipedia.org/wiki/Alain_de_Cadenet
+BIRTH|1945|Benigno Fitial, Mariana Islander businessman and politician, 7th Governor of the Northern Mariana Islands|https://en.wikipedia.org/wiki/Benigno_Fitial
+BIRTH|1945|Simon Townsend, Australian journalist and television host|https://en.wikipedia.org/wiki/Simon_Townsend
+BIRTH|1946|Richard Codey, American politician, 53rd Governor of New Jersey|https://en.wikipedia.org/wiki/Richard_Codey
+BIRTH|1946|Ismaïl Omar Guelleh, Ethiopian-Djiboutian lawyer and politician, President of Djibouti|https://en.wikipedia.org/wiki/Ismaïl_Omar_Guelleh
+BIRTH|1947|Neil Rosenshein, American tenor and actor|https://en.wikipedia.org/wiki/Neil_Rosenshein
+BIRTH|1949|Jim Price, American basketball player and coach|https://en.wikipedia.org/wiki/Jim_Price_(basketball)
+BIRTH|1949|Masanori Sekiya, Japanese race car driver|https://en.wikipedia.org/wiki/Masanori_Sekiya
+BIRTH|1950|Gavyn Davies, English journalist and businessman|https://en.wikipedia.org/wiki/Gavyn_Davies
+BIRTH|1951|Kathryn Bigelow, American director, producer, and screenwriter|https://en.wikipedia.org/wiki/Kathryn_Bigelow
+BIRTH|1951|Vera Fischer, Brazilian actress, Miss Brasil 1969|https://en.wikipedia.org/wiki/Vera_Fischer_(actress)
+BIRTH|1951|Gunnar Graps, Estonian singer and guitarist|https://en.wikipedia.org/wiki/Gunnar_Graps
+BIRTH|1952|Sheila Copps, Canadian journalist and politician, 6th Deputy Prime Minister of Canada|https://en.wikipedia.org/wiki/Sheila_Copps
+BIRTH|1952|Bappi Lahiri, Indian singer-songwriter and producer|https://en.wikipedia.org/wiki/Bappi_Lahiri
+BIRTH|1952|Jim Wetherbee, American captain, engineer, and astronaut|https://en.wikipedia.org/wiki/Jim_Wetherbee
+BIRTH|1953|Curtis Armstrong, American actor, singer, and producer|https://en.wikipedia.org/wiki/Curtis_Armstrong
+BIRTH|1953|Steve Bannon, American media executive and political figure|https://en.wikipedia.org/wiki/Steve_Bannon
+BIRTH|1953|Boris Grebenshchikov, Russian singer-songwriter and guitarist|https://en.wikipedia.org/wiki/Boris_Grebenshchikov
+BIRTH|1953|Tarmo Kõuts, Estonian admiral and politician|https://en.wikipedia.org/wiki/Tarmo_Kõuts
+BIRTH|1953|Lyle Mays, American keyboardist and composer|https://en.wikipedia.org/wiki/Lyle_Mays
+BIRTH|1953|Richard Stone, American composer|https://en.wikipedia.org/wiki/Richard_Stone_(composer)
+BIRTH|1954|Arthur Smith, English comedian, actor, and screenwriter|https://en.wikipedia.org/wiki/Arthur_Smith_(comedian)
+BIRTH|1955|Pierre Mondou, Canadian ice hockey player|https://en.wikipedia.org/wiki/Pierre_Mondou
+BIRTH|1955|Bill Nye, American engineer, educator, and television host|https://en.wikipedia.org/wiki/Bill_Nye
+BIRTH|1956|William Fichtner, American actor|https://en.wikipedia.org/wiki/William_Fichtner
+BIRTH|1956|John McCarthy, English journalist and author|https://en.wikipedia.org/wiki/John_McCarthy_(journalist)
+BIRTH|1956|Nazrin Shah of Perak, Sultan of Perak|https://en.wikipedia.org/wiki/Nazrin_Shah_of_Perak
+BIRTH|1957|Kenny Acheson, Northern Irish race car driver|https://en.wikipedia.org/wiki/Kenny_Acheson
+BIRTH|1957|Edda Heiðrún Backman, Icelandic actress, singer, director and artist|https://en.wikipedia.org/wiki/Edda_Heiðrún_Backman
+BIRTH|1957|Frank Boeijen, Dutch singer-songwriter and guitarist|https://en.wikipedia.org/wiki/Frank_Boeijen
+BIRTH|1957|Caroline Kennedy, American lawyer and diplomat, 27th United States Ambassador to Australia, daughter of President John F. Kennedy|https://en.wikipedia.org/wiki/Caroline_Kennedy
+BIRTH|1957|Callie Khouri, American director, producer, and screenwriter|https://en.wikipedia.org/wiki/Callie_Khouri
+BIRTH|1957|Michael A. Stackpole, American game designer and author|https://en.wikipedia.org/wiki/Michael_A._Stackpole
+BIRTH|1958|Tetsuya Komuro, Japanese singer-songwriter, and producer|https://en.wikipedia.org/wiki/Tetsuya_Komuro
+BIRTH|1958|Mike Scioscia, American baseball player and manager|https://en.wikipedia.org/wiki/Mike_Scioscia
+BIRTH|1959|Charlie Burchill, Scottish guitarist and songwriter|https://en.wikipedia.org/wiki/Charlie_Burchill
+BIRTH|1959|Viktoria Mullova, Russian violinist|https://en.wikipedia.org/wiki/Viktoria_Mullova
+BIRTH|1960|Kevin Henkes, American author and illustrator|https://en.wikipedia.org/wiki/Kevin_Henkes
+BIRTH|1960|Ken O'Brien, American football player and coach|https://en.wikipedia.org/wiki/Ken_O'Brien
+BIRTH|1960|Tim Pawlenty, American lawyer and politician, 39th Governor of Minnesota|https://en.wikipedia.org/wiki/Tim_Pawlenty
+BIRTH|1960|Michael Rispoli, American actor|https://en.wikipedia.org/wiki/Michael_Rispoli
+BIRTH|1960|Maria Schneider, American composer and musician|https://en.wikipedia.org/wiki/Maria_Schneider_(musician)
+BIRTH|1960|Yulia Tymoshenko, Ukrainian economist and politician, 10th Prime Minister of Ukraine|https://en.wikipedia.org/wiki/Yulia_Tymoshenko
+BIRTH|1960|Gianni Vernetti, Italian lawyer and politician|https://en.wikipedia.org/wiki/Gianni_Vernetti
+BIRTH|1961|Samantha Bond, English actress|https://en.wikipedia.org/wiki/Samantha_Bond
+BIRTH|1961|Steve Oedekerk, American actor, director, and screenwriter|https://en.wikipedia.org/wiki/Steve_Oedekerk
+BIRTH|1962|Charlie Benante, American drummer and songwriter|https://en.wikipedia.org/wiki/Charlie_Benante
+BIRTH|1962|Mike Bordin, American drummer|https://en.wikipedia.org/wiki/Mike_Bordin
+BIRTH|1962|Davey Boy Smith, English-Canadian wrestler|https://en.wikipedia.org/wiki/Davey_Boy_Smith
+BIRTH|1963|Fisher Stevens, American actor, director, and producer|https://en.wikipedia.org/wiki/Fisher_Stevens
+BIRTH|1964|Robin Givens, American actress|https://en.wikipedia.org/wiki/Robin_Givens
+BIRTH|1964|Roberto Mancini, Italian footballer and manager|https://en.wikipedia.org/wiki/Roberto_Mancini
+BIRTH|1964|Hisayuki Sasaki, Japanese golfer|https://en.wikipedia.org/wiki/Hisayuki_Sasaki
+BIRTH|1965|Danielle Ammaccapane, American golfer|https://en.wikipedia.org/wiki/Danielle_Ammaccapane
+BIRTH|1966|Andy Merrill, American television writer, producer and voice actor|https://en.wikipedia.org/wiki/Andy_Merrill
+BIRTH|1968|Al Barrow, English bass guitarist|https://en.wikipedia.org/wiki/Al_Barrow
+BIRTH|1968|Michael Vartan, French-American actor|https://en.wikipedia.org/wiki/Michael_Vartan
+BIRTH|1969|El Chombo, Panamanian singer-songwriter|https://en.wikipedia.org/wiki/El_Chombo
+BIRTH|1969|Ruth George, English politician|https://en.wikipedia.org/wiki/Ruth_George
+BIRTH|1969|Damian Hinds, English politician|https://en.wikipedia.org/wiki/Damian_Hinds
+BIRTH|1969|Myles Kennedy, American singer-songwriter|https://en.wikipedia.org/wiki/Myles_Kennedy
+BIRTH|1969|Elizabeth Marvel, American actress|https://en.wikipedia.org/wiki/Elizabeth_Marvel
+BIRTH|1970|Kelly Loeffler, American politician and businesswoman|https://en.wikipedia.org/wiki/Kelly_Loeffler
+BIRTH|1970|Han Kang, South Korean writer|https://en.wikipedia.org/wiki/Han_Kang
+BIRTH|1970|Markus Vogl, Austrian politician|https://en.wikipedia.org/wiki/Markus_Vogl
+BIRTH|1971|Kirk Acevedo, American actor|https://en.wikipedia.org/wiki/Kirk_Acevedo
+BIRTH|1971|Larry Allen, American football player|https://en.wikipedia.org/wiki/Larry_Allen
+BIRTH|1971|Iván Rodríguez, Puerto Rican-American baseball player|https://en.wikipedia.org/wiki/Iván_Rodríguez
+BIRTH|1971|Nick Van Exel, American basketball player and coach|https://en.wikipedia.org/wiki/Nick_Van_Exel
+BIRTH|1972|Shane Salerno, American screenwriter and producer|https://en.wikipedia.org/wiki/Shane_Salerno
+BIRTH|1973|Sharlto Copley, South African actor|https://en.wikipedia.org/wiki/Sharlto_Copley
+BIRTH|1973|Samantha Harris, American model and television host|https://en.wikipedia.org/wiki/Samantha_Harris
+BIRTH|1973|Evan Karagias, American wrestler and actor|https://en.wikipedia.org/wiki/Evan_Karagias
+BIRTH|1973|Jin Katagiri, Japanese comedian, actor, sculptor, and potter|https://en.wikipedia.org/wiki/Jin_Katagiri
+BIRTH|1973|Jon Runyan, American football player and politician|https://en.wikipedia.org/wiki/Jon_Runyan
+BIRTH|1973|Twista, American rapper and producer|https://en.wikipedia.org/wiki/Twista
+BIRTH|1974|Wendy Houvenaghel, Northern Irish racing cyclist|https://en.wikipedia.org/wiki/Wendy_Houvenaghel
+BIRTH|1974|Alec Newman, Scottish actor|https://en.wikipedia.org/wiki/Alec_Newman
+BIRTH|1975|Bad Azz, American rapper|https://en.wikipedia.org/wiki/Bad_Azz_(rapper)
+BIRTH|1975|Martín Gramática, Argentine-American football player|https://en.wikipedia.org/wiki/Martín_Gramática
+BIRTH|1975|Rain Vessenberg, Estonian footballer|https://en.wikipedia.org/wiki/Rain_Vessenberg
+BIRTH|1976|Jean Grae, South African-American rapper and producer|https://en.wikipedia.org/wiki/Jean_Grae
+BIRTH|1976|Chad Kilger, Canadian ice hockey player and firefighter|https://en.wikipedia.org/wiki/Chad_Kilger
+BIRTH|1976|Jaleel White, American actor and screenwriter|https://en.wikipedia.org/wiki/Jaleel_White
+BIRTH|1977|Willie Bloomquist, American baseball player|https://en.wikipedia.org/wiki/Willie_Bloomquist
+BIRTH|1977|Bendor Grosvenor, British art historian|https://en.wikipedia.org/wiki/Bendor_Grosvenor
+BIRTH|1977|Andy Panko, American basketball player|https://en.wikipedia.org/wiki/Andy_Panko
+BIRTH|1978|Eszter Molnár, Hungarian tennis player|https://en.wikipedia.org/wiki/Eszter_Molnár
+BIRTH|1978|Jimmy Rollins, American baseball player|https://en.wikipedia.org/wiki/Jimmy_Rollins
+BIRTH|1978|Mike Skinner, English rapper and producer|https://en.wikipedia.org/wiki/Mike_Skinner_(musician)
+BIRTH|1978|Radek Štěpánek, Czech tennis player|https://en.wikipedia.org/wiki/Radek_Štěpánek
+BIRTH|1979|Ricky Carmichael, American motocross racer|https://en.wikipedia.org/wiki/Ricky_Carmichael
+BIRTH|1979|Hilary Hahn, American violinist|https://en.wikipedia.org/wiki/Hilary_Hahn
+BIRTH|1979|Brendan Haywood, American basketball player|https://en.wikipedia.org/wiki/Brendan_Haywood
+BIRTH|1979|Teemu Tainio, Finnish footballer|https://en.wikipedia.org/wiki/Teemu_Tainio
+BIRTH|1980|Jackie Greene, American singer-songwriter and guitarist|https://en.wikipedia.org/wiki/Jackie_Greene
+BIRTH|1980|Veronika Portsmuth, Estonian singer and conductor|https://en.wikipedia.org/wiki/Veronika_Portsmuth
+BIRTH|1980|Michael Yardy, English cricketer|https://en.wikipedia.org/wiki/Michael_Yardy
+BIRTH|1981|Bruno Alves, Portuguese footballer|https://en.wikipedia.org/wiki/Bruno_Alves
+BIRTH|1981|Ryan Jimmo, Canadian mixed martial artist|https://en.wikipedia.org/wiki/Ryan_Jimmo
+BIRTH|1981|Matthew Taylor, English footballer|https://en.wikipedia.org/wiki/Matthew_Taylor_(footballer,_born_1981)
+BIRTH|1982|David Bellion, French footballer|https://en.wikipedia.org/wiki/David_Bellion
+BIRTH|1982|Aleksandr Kerzhakov, Russian footballer|https://en.wikipedia.org/wiki/Aleksandr_Kerzhakov
+BIRTH|1982|Tommy Robinson, English activist, co-founded the English Defence League|https://en.wikipedia.org/wiki/Tommy_Robinson
+BIRTH|1983|Professor Green, English rapper|https://en.wikipedia.org/wiki/Professor_Green
+BIRTH|1983|Henrik Karlsson, Swedish-Kazakhstani ice hockey player|https://en.wikipedia.org/wiki/Henrik_Karlsson
+BIRTH|1983|Donta Smith, American-Venezuelan basketball player|https://en.wikipedia.org/wiki/Donta_Smith
+BIRTH|1984|Leslie Dewan, American entrepreneur|https://en.wikipedia.org/wiki/Leslie_Dewan
+BIRTH|1984|Izumi Kitta, Japanese voice actress and singer|https://en.wikipedia.org/wiki/Izumi_Kitta
+BIRTH|1984|Domata Peko, American football player|https://en.wikipedia.org/wiki/Domata_Peko
+BIRTH|1985|Park Soo-jin, South Korean singer|https://en.wikipedia.org/wiki/Park_Soo-jin
+BIRTH|1985|Alison Pill, Canadian actress|https://en.wikipedia.org/wiki/Alison_Pill
+BIRTH|1985|Thilo Versick, German footballer|https://en.wikipedia.org/wiki/Thilo_Versick
+BIRTH|1986|Suresh Kumar Raina, Indian cricketer|https://en.wikipedia.org/wiki/Suresh_Kumar_Raina
+BIRTH|1986|Steven Silva, American-Filipino footballer|https://en.wikipedia.org/wiki/Steven_Silva
+BIRTH|1986|Xavi Torres, Spanish footballer|https://en.wikipedia.org/wiki/Xavi_Torres
+BIRTH|1986|Oritsé Williams, English singer-songwriter, producer, and dancer|https://en.wikipedia.org/wiki/Oritsé_Williams
+BIRTH|1987|Luigi Datome, Italian basketball player|https://en.wikipedia.org/wiki/Luigi_Datome
+BIRTH|1987|Lashana Lynch, English actress|https://en.wikipedia.org/wiki/Lashana_Lynch
+BIRTH|1989|Michael Floyd, American football player|https://en.wikipedia.org/wiki/Michael_Floyd
+BIRTH|1989|Freddie Sears, English footballer|https://en.wikipedia.org/wiki/Freddie_Sears
+BIRTH|1990|Josh Dubovie, English singer|https://en.wikipedia.org/wiki/Josh_Dubovie
+BIRTH|1992|Ala Boratyn, Polish singer-songwriter|https://en.wikipedia.org/wiki/Ala_Boratyn
+BIRTH|1992|Chanyeol, South Korean rapper, singer, songwriter, actor and model|https://en.wikipedia.org/wiki/Chanyeol
+BIRTH|1992|Bradley Zimmer, American baseball player|https://en.wikipedia.org/wiki/Bradley_Zimmer
+BIRTH|1993|Aubrey Peeples, American actress and singer|https://en.wikipedia.org/wiki/Aubrey_Peeples
+BIRTH|1995|Suliasi Vunivalu, Fijian rugby league player|https://en.wikipedia.org/wiki/Suliasi_Vunivalu
+BIRTH|1996|Mike Williams, Dutch DJ and record producer|https://en.wikipedia.org/wiki/Mike_Williams_(DJ)
+BIRTH|2001|Zoe Colletti, American actress|https://en.wikipedia.org/wiki/Zoe_Colletti
+DEATH|-8|Horace, Roman soldier and poet|https://en.wikipedia.org/wiki/Horace
+DEATH|395|Rufinus, Roman politician|https://en.wikipedia.org/wiki/Rufinus_(consul)
+DEATH|450|Galla Placidia, Roman Empress|https://en.wikipedia.org/wiki/Galla_Placidia
+DEATH|511|Clovis I, king of the Franks|https://en.wikipedia.org/wiki/Clovis_I
+DEATH|602|Maurice, Byzantine emperor|https://en.wikipedia.org/wiki/Maurice_(emperor)
+DEATH|639|Acarius, bishop of Doornik and Noyon|https://en.wikipedia.org/wiki/Acarius
+DEATH|1198|Constance, Queen of Sicily|https://en.wikipedia.org/wiki/Constance_I_of_Sicily
+DEATH|1252|Blanche of Castile|https://en.wikipedia.org/wiki/Blanche_of_Castile
+DEATH|1346|Saint Gregory of Sinai|https://en.wikipedia.org/wiki/Gregory_of_Sinai
+DEATH|1382|Philip van Artevelde, Flemish patriot|https://en.wikipedia.org/wiki/Philip_van_Artevelde
+DEATH|1474|Guillaume Du Fay, French composer and music theorist|https://en.wikipedia.org/wiki/Guillaume_Du_Fay
+DEATH|1570|Jacopo Sansovino, Italian sculptor and architect|https://en.wikipedia.org/wiki/Jacopo_Sansovino
+DEATH|1592|Nakagawa Hidemasa, Japanese commander|https://en.wikipedia.org/wiki/Nakagawa_Hidemasa
+DEATH|1620|Francis, Duke of Pomerania, Bishop of Cammin|https://en.wikipedia.org/wiki/Francis,_Duke_of_Pomerania
+DEATH|1632|John Eliot, English politician|https://en.wikipedia.org/wiki/John_Eliot_(statesman)
+DEATH|1703|Henry Winstanley, English painter and engineer|https://en.wikipedia.org/wiki/Henry_Winstanley
+DEATH|1754|Abraham de Moivre, French-English mathematician and theorist|https://en.wikipedia.org/wiki/Abraham_de_Moivre
+DEATH|1811|Andrew Meikle, Scottish engineer, designed the threshing machine|https://en.wikipedia.org/wiki/Andrew_Meikle
+DEATH|1819|Gustavus Conyngham, Irish-born American merchant sea captain, an officer in the Continental Navy and a privateer|https://en.wikipedia.org/wiki/Gustavus_Conyngham
+DEATH|1822|Old Billy, English barge horse, oldest recorded horse|https://en.wikipedia.org/wiki/Old_Billy
+DEATH|1830|André Parmentier, Belgian-American architect|https://en.wikipedia.org/wiki/André_Parmentier_(landscape_architect)
+DEATH|1852|Ada Lovelace, English mathematician and computer scientist|https://en.wikipedia.org/wiki/Ada_Lovelace
+DEATH|1875|Richard Christopher Carrington, English astronomer and educator|https://en.wikipedia.org/wiki/Richard_Christopher_Carrington
+DEATH|1881|Theobald Boehm, German flute player and composer|https://en.wikipedia.org/wiki/Theobald_Boehm
+DEATH|1884|Fanny Elssler, Austrian ballerina|https://en.wikipedia.org/wiki/Fanny_Elssler
+DEATH|1890|Mahatma Phule, Indian Activist|https://en.wikipedia.org/wiki/Mahatma_Phule
+DEATH|1895|Alexandre Dumas, fils, French novelist and playwright|https://en.wikipedia.org/wiki/Alexandre_Dumas,_fils
+DEATH|1899|Constant Fornerod, Swiss academic and politician, 10th President of the Swiss Council of States|https://en.wikipedia.org/wiki/Constant_Fornerod
+DEATH|1901|Clement Studebaker, American businessman, co-founded Studebaker|https://en.wikipedia.org/wiki/Clement_Studebaker
+DEATH|1908|Jean Albert Gaudry, French geologist and palaeontologist|https://en.wikipedia.org/wiki/Jean_Albert_Gaudry
+DEATH|1916|Emile Verhaeren, Belgian poet and playwright|https://en.wikipedia.org/wiki/Emile_Verhaeren
+DEATH|1919|Manuel Espinosa Batista, Panamanian pharmacist and politician|https://en.wikipedia.org/wiki/Manuel_Espinosa_Batista
+DEATH|1920|Alexius Meinong, Ukrainian-Austrian philosopher and author|https://en.wikipedia.org/wiki/Alexius_Meinong
+DEATH|1921|Douglas Cameron, Canadian contractor and politician, 8th Lieutenant Governor of Manitoba|https://en.wikipedia.org/wiki/Douglas_Cameron_(politician)
+DEATH|1921|Mary Grant Roberts, Australian zoo owner|https://en.wikipedia.org/wiki/Mary_Grant_Roberts
+DEATH|1930|Simon Kahquados, Potawatomi political activist|https://en.wikipedia.org/wiki/Simon_Kahquados
+DEATH|1931|Lya De Putti, Slovak-American actress|https://en.wikipedia.org/wiki/Lya_De_Putti
+DEATH|1934|Baby Face Nelson, American criminal|https://en.wikipedia.org/wiki/Baby_Face_Nelson
+DEATH|1936|Basil Zaharoff, Greek-French businessman and philanthropist|https://en.wikipedia.org/wiki/Basil_Zaharoff
+DEATH|1940|Nicolae Iorga, Romanian historian and politician, 34th Prime Minister of Romania|https://en.wikipedia.org/wiki/Nicolae_Iorga
+DEATH|1943|Ivo Lola Ribar, Croatian soldier and politician|https://en.wikipedia.org/wiki/Ivo_Lola_Ribar
+DEATH|1944|Leonid Mandelstam, Russian physicist and academic|https://en.wikipedia.org/wiki/Leonid_Mandelstam
+DEATH|1953|Eugene O'Neill, American playwright, Nobel Prize laureate|https://en.wikipedia.org/wiki/Eugene_O'Neill
+DEATH|1955|Arthur Honegger, French-Swiss composer and academic|https://en.wikipedia.org/wiki/Arthur_Honegger
+DEATH|1958|Georgi Damyanov, Bulgarian politician, Head of State of Bulgaria|https://en.wikipedia.org/wiki/Georgi_Damyanov
+DEATH|1958|Artur Rodziński, Polish-American conductor|https://en.wikipedia.org/wiki/Artur_Rodziński
+DEATH|1960|Frederick Fane, Irish-English cricketer|https://en.wikipedia.org/wiki/Frederick_Fane
+DEATH|1960|Dirk Jan de Geer, Dutch lawyer and politician, Prime Minister of the Netherlands|https://en.wikipedia.org/wiki/Dirk_Jan_de_Geer
+DEATH|1962|August Lass, Estonian footballer|https://en.wikipedia.org/wiki/August_Lass
+DEATH|1967|Léon M'ba, Gabonese politician, 1st President of Gabon|https://en.wikipedia.org/wiki/Léon_M'ba
+DEATH|1969|May Gibbs, English Australian children's author, illustrator, and cartoonist|https://en.wikipedia.org/wiki/May_Gibbs
+DEATH|1970|Helene Madison, American swimmer and nurse|https://en.wikipedia.org/wiki/Helene_Madison
+DEATH|1973|Frank Christian, American trumpet player|https://en.wikipedia.org/wiki/Frank_Christian_(trumpeter)
+DEATH|1975|Alberto Massimino, Italian automotive engineer|https://en.wikipedia.org/wiki/Alberto_Massimino
+DEATH|1975|Ross McWhirter, English author and activist, co-founded the Guinness Book of Records|https://en.wikipedia.org/wiki/Ross_McWhirter
+DEATH|1977|Mart Laga, Estonian basketball player|https://en.wikipedia.org/wiki/Mart_Laga
+DEATH|1978|Harvey Milk, American lieutenant and politician|https://en.wikipedia.org/wiki/Harvey_Milk
+DEATH|1978|George Moscone, American lawyer and politician, 37th Mayor of San Francisco|https://en.wikipedia.org/wiki/George_Moscone
+DEATH|1980|F. Burrall Hoffman, American architect, designed the Villa Vizcaya|https://en.wikipedia.org/wiki/F._Burrall_Hoffman
+DEATH|1981|Lotte Lenya, Austrian singer and actress|https://en.wikipedia.org/wiki/Lotte_Lenya
+DEATH|1985|Rendra Karno, Indonesian actor|https://en.wikipedia.org/wiki/Rendra_Karno
+DEATH|1986|Steve Tracy, American actor|https://en.wikipedia.org/wiki/Steve_Tracy
+DEATH|1988|John Carradine, American actor|https://en.wikipedia.org/wiki/John_Carradine
+DEATH|1988|Jan Hein Donner, Dutch chess player and author|https://en.wikipedia.org/wiki/Jan_Hein_Donner
+DEATH|1989|Carlos Arias Navarro, Spanish politician, Prime Minister of Spain|https://en.wikipedia.org/wiki/Carlos_Arias_Navarro
+DEATH|1990|David White, American actor|https://en.wikipedia.org/wiki/David_White_(actor)
+DEATH|1990|Basilis C. Xanthopoulos, Greek physicist and academic|https://en.wikipedia.org/wiki/Basilis_C._Xanthopoulos
+DEATH|1992|Ivan Generalić, Croatian painter|https://en.wikipedia.org/wiki/Ivan_Generalić
+DEATH|1994|Fernando Lopes-Graça, Portuguese composer and conductor|https://en.wikipedia.org/wiki/Fernando_Lopes-Graça
+DEATH|1997|Buck Leonard, American baseball player and educator|https://en.wikipedia.org/wiki/Buck_Leonard
+DEATH|1998|Barbara Acklin, American singer-songwriter|https://en.wikipedia.org/wiki/Barbara_Acklin
+DEATH|1998|Gloria Fuertes, Spanish poet and author of children's literature|https://en.wikipedia.org/wiki/Gloria_Fuertes
+DEATH|1999|Yasuhiro Kojima, Japanese-American wrestler and trainer|https://en.wikipedia.org/wiki/Yasuhiro_Kojima
+DEATH|1999|Alain Peyrefitte, French scholar and politician, French Minister of Justice|https://en.wikipedia.org/wiki/Alain_Peyrefitte
+DEATH|1999|Elizabeth Gray Vining, American author and librarian|https://en.wikipedia.org/wiki/Elizabeth_Gray_Vining
+DEATH|2000|Malcolm Bradbury, English author and academic|https://en.wikipedia.org/wiki/Malcolm_Bradbury
+DEATH|2000|Uno Prii, Estonian-Canadian architect|https://en.wikipedia.org/wiki/Uno_Prii
+DEATH|2000|Len Shackleton, English footballer and journalist|https://en.wikipedia.org/wiki/Len_Shackleton
+DEATH|2002|Billie Bird, American actress|https://en.wikipedia.org/wiki/Billie_Bird
+DEATH|2002|Shivmangal Singh Suman, Indian poet and academic|https://en.wikipedia.org/wiki/Shivmangal_Singh_Suman
+DEATH|2005|Jocelyn Brando, American actress|https://en.wikipedia.org/wiki/Jocelyn_Brando
+DEATH|2005|Joe Jones, American singer-songwriter|https://en.wikipedia.org/wiki/Joe_Jones_(singer)
+DEATH|2006|Don Butterfield, American tuba player|https://en.wikipedia.org/wiki/Don_Butterfield
+DEATH|2006|Bebe Moore Campbell, American author and educator|https://en.wikipedia.org/wiki/Bebe_Moore_Campbell
+DEATH|2006|Casey Coleman, American sportscaster|https://en.wikipedia.org/wiki/Casey_Coleman
+DEATH|2007|Bernie Banton, Australian activist|https://en.wikipedia.org/wiki/Bernie_Banton
+DEATH|2007|Robert Cade, American physician and academic, co-invented Gatorade|https://en.wikipedia.org/wiki/Robert_Cade
+DEATH|2007|Sean Taylor, American football player|https://en.wikipedia.org/wiki/Sean_Taylor
+DEATH|2007|Bill Willis, American football player and coach|https://en.wikipedia.org/wiki/Bill_Willis
+DEATH|2008|V. P. Singh, Indian lawyer and politician, 7th Prime Minister of India|https://en.wikipedia.org/wiki/V._P._Singh
+DEATH|2009|Al Alberts, American singer-songwriter|https://en.wikipedia.org/wiki/Al_Alberts
+DEATH|2010|Irvin Kershner, American actor, director, and producer|https://en.wikipedia.org/wiki/Irvin_Kershner
+DEATH|2011|Len Fulford, English photographer and director|https://en.wikipedia.org/wiki/Len_Fulford
+DEATH|2011|Ken Russell, English actor, director, producer, and screenwriter|https://en.wikipedia.org/wiki/Ken_Russell
+DEATH|2011|Gary Speed, Welsh footballer and manager|https://en.wikipedia.org/wiki/Gary_Speed
+DEATH|2012|Mickey Baker, American guitarist|https://en.wikipedia.org/wiki/Mickey_Baker
+DEATH|2012|Ab Fafié, Dutch footballer and manager|https://en.wikipedia.org/wiki/Ab_Fafié
+DEATH|2012|Érik Izraelewicz, French journalist and author|https://en.wikipedia.org/wiki/Érik_Izraelewicz
+DEATH|2012|Marvin Miller, American businessman and union leader|https://en.wikipedia.org/wiki/Marvin_Miller
+DEATH|2012|Jack Wishna, American photographer and businessman, co-founded Rockcityclub|https://en.wikipedia.org/wiki/Jack_Wishna
+DEATH|2013|Lewis Collins, English-American actor|https://en.wikipedia.org/wiki/Lewis_Collins
+DEATH|2013|Herbert F. DeSimone, American lawyer and politician, Attorney General of Rhode Island|https://en.wikipedia.org/wiki/Herbert_F._DeSimone
+DEATH|2013|Volker Roemheld, German physiologist and biologist|https://en.wikipedia.org/wiki/Volker_Roemheld
+DEATH|2013|Nílton Santos, Brazilian footballer|https://en.wikipedia.org/wiki/Nílton_Santos
+DEATH|2013|Manuel F. Segura, Filipino colonel|https://en.wikipedia.org/wiki/Manuel_F._Segura
+DEATH|2014|Wanda Błeńska, Polish physician and missionary|https://en.wikipedia.org/wiki/Wanda_Błeńska
+DEATH|2014|Phillip Hughes, Australian cricketer|https://en.wikipedia.org/wiki/Phillip_Hughes
+DEATH|2014|P. D. James, English author|https://en.wikipedia.org/wiki/P._D._James
+DEATH|2014|Jack Kyle, Irish rugby player and humanitarian|https://en.wikipedia.org/wiki/Jack_Kyle
+DEATH|2014|Fernance B. Perry, Portuguese-American businessman and philanthropist|https://en.wikipedia.org/wiki/Fernance_B._Perry
+DEATH|2015|Mark Behr, Tanzanian-South African author and academic|https://en.wikipedia.org/wiki/Mark_Behr
+DEATH|2015|Maurice Strong, Canadian businessman and diplomat|https://en.wikipedia.org/wiki/Maurice_Strong
+DEATH|2015|Garrett Swasey, American figure skater and coach|https://en.wikipedia.org/wiki/Garrett_Swasey
+DEATH|2015|Philippe Washer, Belgian tennis player and golfer|https://en.wikipedia.org/wiki/Philippe_Washer
+DEATH|2016|Ioannis Grivas, Greek statesman|https://en.wikipedia.org/wiki/Ioannis_Grivas
+DEATH|2020|Mohsen Fakhrizadeh, Iranian nuclear scientist|https://en.wikipedia.org/wiki/Mohsen_Fakhrizadeh
+DEATH|2021|Apetor, Norwegian YouTuber|https://en.wikipedia.org/wiki/Apetor
+DEATH|2024|Mary McGeeAmerican motorcycle racer|https://en.wikipedia.org/wiki/Mary_McGee

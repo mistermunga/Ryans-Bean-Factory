@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${pageTitle}">RYAN MUNGA - SOFTWARE ENGINEER</title>
+    <link rel="stylesheet" th:href="@{/css/profile.css}">
+</head>
+<body>
+<div class="header">
+    <div class="header-left" th:text="${headerLeft}">Ryan's Bean Factory</div>
+    <div class="header-right" th:text="${headerRight}">SPRING BOOT ENGINEER • NAIROBI, KE</div>
+</div>
+
+<div class="title-block">
+    <div class="name" th:text="${name}">RYAN MUNGA</div>
+    <div class="subtitle" th:text="${subtitle}">Software Engineer — System Profile v2.1.4</div>
+</div>
+
+<div class="section-title">About / Overview</div>
+<div class="about">
+    <p th:each="paragraph : ${aboutParagraphs}" th:text="${paragraph}">
+        About paragraph goes here
+    </p>
+</div>
+
+<div class="section-title">Technical Specifications</div>
+<table>
+    <thead>
+    <tr>
+        <th>Component</th>
+        <th>Specification</th>
+        <th>Proficiency</th>
+        <th>Status</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="spec : ${technicalSpecs}">
+        <td th:text="${spec.component}">Component</td>
+        <td th:text="${spec.specification}">Specification</td>
+        <td th:text="${spec.proficiency}">Proficiency</td>
+        <td>
+                    <span th:class="'status ' + ${spec.statusClass}"
+                          th:text="${spec.statusText}">STATUS</span>
+        </td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="color-bar">
+    <div th:each="color : ${colorBarColors}" th:style="'background:' + ${color}"></div>
+</div>
+
+<div class="footer">
+    <div th:text="${footerText}">© 2025 RYAN MUNGA. PRODUCED AT RYANSBEANFACTORY.XYZ</div>
+    <div class="version" th:text="${buildVersion}">BUILD 2.1.4-SNAPSHOT</div>
+</div>
+</body>
+</html>

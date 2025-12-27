@@ -29,6 +29,8 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
 	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
 	implementation 'io.github.wimdeblauwe:htmx-spring-boot-thymeleaf:5.0.0'
+    implementation 'org.hibernate.orm:hibernate-community-dialects:6.5.3.Final'
+    implementation 'org.xerial:sqlite-jdbc:3.47.1.0'
 	compileOnly 'org.projectlombok:lombok'
 	runtimeOnly 'org.postgresql:postgresql'
 	annotationProcessor 'org.projectlombok:lombok'
