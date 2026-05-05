@@ -1,0 +1,20 @@
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'xyz.ryansbeanfactory.writer.BlogWriter'
+}
+
+dependencies {
+    implementation project(':shared')
+    implementation 'org.hibernate.orm:hibernate-core:6.5.3.Final'
+    implementation 'org.xerial:sqlite-jdbc:3.47.1.0'
+    implementation 'org.hibernate.orm:hibernate-community-dialects:6.5.3.Final'
+    compileOnly 'org.projectlombok:lombok:1.18.40'
+    annotationProcessor 'org.projectlombok:lombok:1.18.40'
+}
+
+run {
+    standardInput = System.in
+}
