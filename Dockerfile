@@ -1,17 +1,14 @@
 FROM amazoncorretto:25-alpine-jdk
 LABEL authors="Ryan"
 
-# Set working directory
 WORKDIR /app
 
-# Copy the JAR file
-COPY build/libs/*-SNAPSHOT.jar app.jar
+# Copy the JAR file (now built by blog-app subproject)
+COPY blog-app/build/libs/*-SNAPSHOT.jar app.jar
 
-# Copy the database file
-COPY src/main/resources/databases/blog.db /app/blog.db
+# Copy the database file (now lives in shared)
+COPY shared/src/main/resources/databases/blog.db blog.db
 
-# Expose the port
 EXPOSE 8080
 
-# Run the application
 ENTRYPOINT ["java", "-jar", "app.jar"]
