@@ -16,6 +16,10 @@ public class BlogPost {
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private Long blogID;
 
+    @Enumerated(EnumType.STRING)
+    @Column(name = "blog_type")
+    private BlogType blogType;
+
     @Column(name = "blog_title")
     private String blogTitle;
 
