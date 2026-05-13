@@ -1,9 +1,11 @@
 package xyz.ryansbeanfactory.controller;
 
-import xyz.ryansbeanfactory.dto.TechnicalSpec;
+import xyz.ryansbeanfactory.dto.SkillCategory;
+import xyz.ryansbeanfactory.dto.SkillItem;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+
 import java.util.List;
 
 @Controller
@@ -11,47 +13,45 @@ public class ProfileController {
 
     @GetMapping("/")
     public String profile(Model model) {
-        // Simple String attributes
-        model.addAttribute("pageTitle", "RYAN MUNGA - SOFTWARE ENGINEER");
-        model.addAttribute("headerLeft", "Ryan's Bean Factory");
-        model.addAttribute("headerRight", "SPRING BOOT ENGINEER • NAIROBI, KE");
+
+        model.addAttribute("pageTitle", "RYAN MUNGA — SOFTWARE ENGINEER");
         model.addAttribute("name", "RYAN MUNGA");
-        model.addAttribute("subtitle", "Software Engineer");
+        model.addAttribute("subtitle", "SOFTWARE ENGINEER — BACKEND SYSTEMS");
 
-        // About paragraphs as a List
-        List<String> aboutParagraphs = List.of(
-                "Aspiring Java Spring Boot developer with focus on backend architecture and API design. " +
-                        "Currently building enterprise-grade applications with emphasis on clean code principles " +
-                        "and scalable system design.",
-                "Interests span medieval history, strategy games, and technical system documentation. " +
-                        "Advocates for functional design over aesthetic trends. Near graduation and actively " +
-                        "building production-ready portfolio projects."
-        );
-        model.addAttribute("aboutParagraphs", aboutParagraphs);
+        model.addAttribute("aboutParagraphs", List.of(
+                "I am a driven Spring Boot developer with a focus on Software Architecture, Backend Systems, and API design. " +
+                        "At the moment I am building enterprise grade applications with an emphasis on scalability and extensibility.",
+                "My interests span, in no particular order, pre-modern history, strategy and role-playing games, and electronic dance music.",
+                "I graduate this September and am busy building projects in the meantime."
+        ));
 
-        // Technical specs using DTO
-        List<TechnicalSpec> technicalSpecs = List.of(
-                new TechnicalSpec("PRIMARY STACK", "Java Spring Boot", "Advanced", "active", "ACTIVE"),
-                new TechnicalSpec("FRAMEWORK", "Spring MVC, Spring Data JPA", "Intermediate", "active", "ACTIVE"),
-                new TechnicalSpec("DATABASE", "PostgreSQL, MySQL", "Intermediate", "active", "ACTIVE"),
-                new TechnicalSpec("TEMPLATE ENGINE", "Thymeleaf", "Learning", "building", "IN DEVELOPMENT"),
-                new TechnicalSpec("BUILD TOOLS", "Maven, Gradle", "Intermediate", "active", "ACTIVE"),
-                new TechnicalSpec("DEPLOYMENT", "Render, Docker", "Intermediate", "active", "ACTIVE"),
-                new TechnicalSpec("OPERATING SYSTEM", "Windows Development Environment", "Advanced", "active", "ACTIVE"),
-                new TechnicalSpec("VERSION CONTROL", "Git, GitHub", "Intermediate", "active", "ACTIVE")
-        );
-        model.addAttribute("technicalSpecs", technicalSpecs);
+        model.addAttribute("skillCategories", List.of(
+                new SkillCategory("BACKEND", "accent-green", List.of(
+                        new SkillItem("Java Spring Boot", "ADV"),
+                        new SkillItem("Spring MVC", "INT"),
+                        new SkillItem("Spring Data JPA", "INT"),
+                        new SkillItem("REST API Design", "INT")
+                )),
+                new SkillCategory("DATABASE", "accent-cyan", List.of(
+                        new SkillItem("PostgreSQL", "INT"),
+                        new SkillItem("MySQL", "INT"),
+                        new SkillItem("JDBC", "INT")
+                )),
+                new SkillCategory("FRONTEND", "accent-yellow", List.of(
+                        new SkillItem("Thymeleaf", "LRN"),
+                        new SkillItem("HTML / CSS", "INT"),
+                        new SkillItem("JavaScript", "BAS")
+                )),
+                new SkillCategory("TOOLING & OPS", "accent-orange", List.of(
+                        new SkillItem("Maven / Gradle", "INT"),
+                        new SkillItem("Git / GitHub", "INT"),
+                        new SkillItem("Docker", "INT"),
+                        new SkillItem("Render", "INT")
+                ))
+        ));
 
-        // Color bar colors
-        List<String> colorBarColors = List.of(
-                "#FF0033", "#FF6A00", "#FFD400", "#00FF57",
-                "#00E5FF", "#0057FF", "#9A00FF", "#FF009D"
-        );
-        model.addAttribute("colorBarColors", colorBarColors);
-
-        // Footer attributes
-        model.addAttribute("footerText", "© 2025 RYAN MUNGA. PRODUCED AT RYANSBEANFACTORY.XYZ");
-        model.addAttribute("buildVersion", "BUILD 0.0.1-SNAPSHOT");
+        model.addAttribute("footerText", "© 2026 RYAN MUNGA — RYANSBEANFACTORY.XYZ");
+        model.addAttribute("buildVersion", "BUILD 0.0.2-SNAPSHOT");
 
         return "profile";
     }

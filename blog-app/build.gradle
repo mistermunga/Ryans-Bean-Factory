@@ -16,6 +16,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
     implementation 'io.github.wimdeblauwe:htmx-spring-boot-thymeleaf:5.0.0'
     implementation 'org.xerial:sqlite-jdbc:3.47.1.0'
+    implementation 'org.commonmark:commonmark:0.28.0'
     compileOnly 'org.projectlombok:lombok:1.18.40'
     annotationProcessor 'org.projectlombok:lombok:1.18.40'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
