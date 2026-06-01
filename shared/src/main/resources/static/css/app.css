@@ -12,21 +12,20 @@
 }
 
 :root {
-    --bg:           #0e0e0e;
-    --bg-raised:    #131210;
-    --bg-card:      #111009;
-    --text:         #c8b89a;
-    --text-muted:   #6a5a3a;
-    --amber:        #e8c87a;
-    --amber-dim:    #b89a50;
-    --border:       #2a2218;
-    --border-light: #3a2e1e;
+    --bg:           #000000;
+    --bg-raised:    #0a0a0a;
+    --bg-card:      #080808;
+    --text:         #e8e8e8;
+    --text-muted:   #888888;
+    --amber:        #ff00cc;
+    --amber-dim:    #aa0088;
+    --border:       #1a1a1a;
+    --border-light: #2a2a2a;
 
-    /* skill card accent colours */
-    --accent-amber:  #e8c87a;
-    --accent-teal:   #5abfb0;
-    --accent-slate:  #7a9ab0;
-    --accent-purple: #9a7ab0;
+    --accent-amber:  #ff00cc;
+    --accent-teal:   #ff00cc;
+    --accent-slate:  #ff00cc;
+    --accent-purple: #ff00cc;
 }
 
 html { scroll-behavior: smooth; }
@@ -94,7 +93,8 @@ a { color: inherit; text-decoration: none; }
 
 .nav-link.active {
     color: var(--amber);
-    border-color: var(--amber-dim);
+    border-color: var(--amber);
+    background: rgba(240, 200, 204, 0.08);
 }
 
 .topbar-right {
@@ -116,7 +116,8 @@ a { color: inherit; text-decoration: none; }
 
 .icon-btn:hover {
     color: var(--amber);
-    border-color: var(--amber-dim);
+    border-color: var(--amber);
+    background: rgba(255, 0, 204, 0.08);
 }
 
 .topbar-clock {
@@ -214,7 +215,7 @@ a { color: inherit; text-decoration: none; }
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+    gap: 32px 48px;
 }
 
 /* span first card that ends up alone on second row */
@@ -223,10 +224,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 .skill-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--border-light);
-    padding: 18px 20px;
+    border-left: 2px solid var(--amber);
+    padding: 4px 0 4px 16px;
 }
 
 /* accent variants */
@@ -237,16 +236,17 @@ a { color: inherit; text-decoration: none; }
 
 .skill-card-header {
     font-size: 10px;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
     text-transform: uppercase;
-    color: var(--text-muted);
-    margin-bottom: 14px;
+    color: var(--amber);
+    margin-bottom: 12px;
+    opacity: 0.9;
 }
 
-.skill-card.amber  .skill-card-header { color: var(--accent-amber); opacity: 0.7; }
-.skill-card.teal   .skill-card-header { color: var(--accent-teal);  opacity: 0.7; }
-.skill-card.slate  .skill-card-header { color: var(--accent-slate); opacity: 0.7; }
-.skill-card.purple .skill-card-header { color: var(--accent-purple); opacity: 0.7; }
+.skill-card.amber  .skill-card-header { color: var(--accent-amber); opacity: 0.9; }
+.skill-card.teal   .skill-card-header { color: var(--accent-teal);  opacity: 0.9; }
+.skill-card.slate  .skill-card-header { color: var(--accent-slate); opacity: 0.9; }
+.skill-card.purple .skill-card-header { color: var(--accent-purple); opacity: 0.9; }
 
 .skill-list {
     list-style: none;
@@ -256,37 +256,20 @@ a { color: inherit; text-decoration: none; }
 }
 
 .skill-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 13px;
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.9;
 }
 
 .skill-name {
-    color: var(--text);
-}
-
-.skill-level {
-    font-size: 10px;
-    letter-spacing: 1px;
-    color: var(--text-muted);
+    color: #ffffff;
 }
 
 /* ── SCANLINE STRIP ───────────────────────────────────────── */
 .scanline-strip {
-    height: 18px;
+    height: 1px;
     margin-top: 56px;
-    background: repeating-linear-gradient(
-            90deg,
-            #e8c87a22 0px,  #e8c87a22 40px,
-            #5abfb022 40px, #5abfb022 80px,
-            #7a9ab022 80px, #7a9ab022 120px,
-            #9a7ab022 120px,#9a7ab022 160px,
-            #3a2e1e44 160px,#3a2e1e44 200px,
-            #e8c87a11 200px,#e8c87a11 240px,
-            transparent    240px, transparent    280px
-    );
-    opacity: 0.8;
+    background: var(--amber-dim);
 }
 
 /* ── FOOTER ───────────────────────────────────────────────── */
@@ -309,8 +292,98 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ── BLOG PAGE (stubs — flesh out when we get there) ──────── */
-.blog-list { }
-.blog-card { }
+/* ── BLOG LIST ────────────────────────────────────────────── */
+.blog-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.blog-card {
+    display: block;
+    padding: 24px 0 24px 20px;
+    border-left: 2px solid var(--border-light);
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: border-color 0.15s, padding-left 0.15s;
+}
+
+.blog-card:first-child {
+    border-top: 1px solid var(--border);
+}
+
+.blog-card:hover {
+    border-left-color: var(--amber);
+    padding-left: 28px;
+}
+
+.blog-card-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.blog-type {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--amber);
+}
+
+.blog-date {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+}
+
+.blog-card-title {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 6px;
+    transition: color 0.15s;
+}
+
+.blog-card:hover .blog-card-title {
+    color: var(--amber);
+}
+
+.blog-card-summary {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.blog-empty {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    padding: 32px 0;
+}
+
+/* ── BACK LINK ────────────────────────────────────────────── */
+.back-link-row {
+    margin-bottom: 40px;
+}
+
+.back-link {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    border-left: 2px solid var(--border-light);
+    padding: 6px 0 6px 16px;
+    display: inline-block;
+    transition: color 0.15s, border-color 0.15s, padding-left 0.15s;
+}
+
+.back-link:hover {
+    color: var(--amber);
+    border-left-color: var(--amber);
+    padding-left: 24px;
+}
 
 /* ── RESPONSIVE ───────────────────────────────────────────── */
 @media (max-width: 780px) {

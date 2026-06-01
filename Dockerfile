@@ -4,7 +4,7 @@ LABEL authors="Ryan"
 WORKDIR /app
 
 # Copy the JAR file (now built by blog-app subproject)
-COPY blog-app/build/libs/*-SNAPSHOT.jar app.jar
+COPY blog-app/build/libs/blog-app.jar app.jar
 
 # Copy the database file (now lives in shared)
 COPY shared/src/main/resources/databases/blog.db blog.db
