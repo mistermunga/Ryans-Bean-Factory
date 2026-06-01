@@ -1,108 +1,135 @@
 <!DOCTYPE html>
 <html lang="en" xmlns:th="http://www.thymeleaf.org">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title th:text="${pageTitle}">RYAN MUNGA — SOFTWARE ENGINEER</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" th:href="@{/css/app.css}">
-</head>
-<body>
-
-<!-- TOPBAR -->
-<header class="topbar">
-    <div class="topbar-left">
-        <span class="topbar-logo">RYAN'S BEAN FACTORY</span>
-        <nav class="topbar-nav">
-            <a th:href="@{/}" class="nav-link active">// PROFILE</a>
-            <a th:href="@{/blog}" class="nav-link">// BLOG</a>
-        </nav>
-    </div>
-    <div class="topbar-right">
-        <a href="https://github.com/mistermunga" target="_blank" rel="noopener" class="icon-btn" title="GitHub">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-            </svg>
-        </a>
-        <a href="mailto:ryan.munga.njeru@gmail.com" class="icon-btn" title="Email">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-            </svg>
-        </a>
-        <a href="https://www.instagram.com/_.munga._/" target="_blank" rel="noopener" class="icon-btn" title="Instagram">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-            </svg>
-        </a>
-        <span class="topbar-clock" id="clock">00:00:00 NBI</span>
-    </div>
-</header>
-
-<!-- MAIN CONTENT -->
-<main class="main">
-
-    <!-- TITLE BLOCK -->
-    <section class="title-block">
-        <h1 class="callsign" th:text="${name}">RYAN MUNGA</h1>
-        <p class="designation" th:text="${subtitle}">SOFTWARE ENGINEER — BACKEND SYSTEMS</p>
-    </section>
-
-    <hr class="divider">
-
-    <!-- ABOUT -->
-    <section class="section">
-        <div class="section-label">// ABOUT</div>
-        <div class="about-body">
-            <p th:each="paragraph : ${aboutParagraphs}" th:text="${paragraph}">About paragraph goes here.</p>
-        </div>
-    </section>
-
-    <hr class="divider">
-
-    <!-- SKILLS -->
-    <section class="section">
-        <div class="section-label">// SYSTEMS &amp; CAPABILITIES</div>
-        <div class="skills-grid">
-            <div th:each="category : ${skillCategories}" th:class="'skill-card ' + ${category.accentClass}">
-                <div class="skill-card-header" th:text="${category.name}">BACKEND</div>
-                <ul class="skill-list">
-                    <li th:each="skill : ${category.skills}" class="skill-item">
-                        <span class="skill-name" th:text="${skill.name}">Java Spring Boot</span>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- SCANLINE STRIP -->
-    <div class="scanline-strip"></div>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-    <span th:text="${footerText}">© 2026 RYAN MUNGA — RYANSBEANFACTORY.XYZ</span>
-    <span class="build-tag" th:text="${buildVersion}">BUILD 0.0.2-SNAPSHOT</span>
-</footer>
-
+<!--/*@thymesVar id="weather" type="java.lang.String"*/-->
+<!--/*@thymesVar id="skillCategories" type="java.util.List<xyz.ryansbeanfactory.controller.ProfileController.SkillCategory>"*/-->
+<!--/*@thymesVar id="projects" type="java.util.List<xyz.ryansbeanfactory.controller.ProfileController.ProjectInfo>"*/-->
 <script>
-    (function () {
-        function updateClock() {
-            const now = new Date();
-            const h = String(now.getHours()).padStart(2, '0');
-            const m = String(now.getMinutes()).padStart(2, '0');
-            const s = String(now.getSeconds()).padStart(2, '0');
-            document.getElementById('clock').textContent = h + ':' + m + ':' + s + ' NBI';
-        }
-        updateClock();
-        setInterval(updateClock, 1000);
+    (function(){
+        let t = localStorage.getItem('theme') ||
+            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
     })();
 </script>
+<head>
+
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ryan Munga</title>
+    <link rel="preconnect" href="https://fonts.cdnfonts.com">
+    <link href="https://fonts.cdnfonts.com/css/ibm-plex-sans" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/ibm-plex-mono" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/base.css}">
+    <link rel="stylesheet" th:href="@{/css/layout.css}">
+    <link rel="stylesheet" th:href="@{/css/profile.css}">
+    <script th:src="@{/js/theme.js}" defer></script>
+    <script th:src="@{/js/clock.js}" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <div class = "container">
+            <div class="header-title">
+                <strong>ryan munga</strong> <span>/ bean factory</span>
+            </div>
+            <nav class="header-nav">
+                <a th:href="@{/}" class="nav-link active">/ profile</a>
+                <a th:href="@{/blog}" class="nav-link">/ blog</a>
+            </nav>
+            <div class="dynamic-data">
+                <span id="clock"></span>
+                <span id="weather" th:text="${weather}"></span>
+            </div>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                <span id="theme-label">[ light ]</span>
+            </button>
+            <div class="social-links">
+                <a href="https://github.com/mistermunga" target="_blank" rel="noopener" class="icon-btn icon-fill" title="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                </a>
+                <a href="mailto:ryan.munga.njeru@gmail.com" class="icon-btn icon-stroke" title="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/_.munga._/" target="_blank" rel="noopener" class="icon-btn icon-stroke" title="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="bio">
+            <div class="container">
+                <a href="https://github.com/mistermunga" class="tagline-link" target="_blank">github.com/mistermunga</a>
+                <h1>Ryan Munga</h1>
+                <p>Backend developer <span>specialising in</span> Java &amp; Spring Boot. <span>Final Year Software Engineering student at</span> USIU-Africa. <span>Currently building at</span> Marsoney Labs</p>
+            </div>
+        </section>
+
+        <section id="skills-section">
+            <div class="container">
+                <div th:each="category : ${skillCategories}" class="skill-card">
+                    <div class="skill-card-header" th:text="${category.name}"></div>
+                    <ul class="skill-list">
+                        <li th:each="skill : ${category.skills}" class="skill-item">
+                            <span class="skill-name" th:text="${skill}"></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects-section">
+            <div class="projects-title">
+                <div class="container">
+                    <h2>Selected Projects</h2>
+                </div>
+            </div>
+            <div th:each="project : ${projects}" class="project-card">
+                <div class="container">
+                    <div class="project-description">
+                        <h3><a th:href="${project.link}" th:text="${project.title}"></a></h3>
+                        <p th:text="${project.description}"></p>
+                    </div>
+                    <div class="project-technologies">
+                        <div class="tech-tags">
+                            <span th:each="technology : ${project.technologies}"
+                                  th:text="${technology}">
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class = "container">
+            <span>Ryan Munga &copy; 2026</span>
+            <span><a href="mailto:ryan.munga.njeru@gmail.com">EMAIL</a></span>
+        </div>
+    </footer>
+
+    <script>
+        setTimeout(() => {
+            document.querySelectorAll("#bio p span").forEach(el => {
+                el.classList.add("text-visible");
+            });
+        }, 800);
+    </script>
 
 </body>
+
 </html>
