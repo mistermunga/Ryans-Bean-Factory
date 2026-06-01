@@ -1,147 +1,193 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* === profile.css === */
+
+
+/* === Bio / Hero === */
+
+#bio {
+    border-bottom: 1px solid var(--color-border);
+    transition: border-color 0.2s ease;
 }
 
-body {
-    background: #0a0a0a;
-    color: #e0e0e0;
-    font-family: 'JetBrains Mono', monospace;
+#bio .container {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.tagline-link {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 300;
     font-size: 14px;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 4px;
+    transition: color 0.2s ease;
+}
+
+.tagline-link:hover {
+    color: var(--color-text);
+    text-decoration: underline;
+}
+
+#bio p {
+    font-size: 18px;
     line-height: 1.6;
-    padding: 40px;
+    max-width: 720px;
+    font-weight: 700;
+    font-family: "IBM Plex Sans", sans-serif;
+    color: var(--color-text);
 }
 
-.header {
-    border-bottom: 1px solid #333;
-    padding-bottom: 20px;
-    margin-bottom: 40px;
+#bio p span {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+    font-weight: 400;
+    color: var(--color-text-muted);
+}
+
+#bio p span.text-visible {
+    opacity: 1;
+}
+
+
+/* === Skills === */
+
+#skills-section {
+    border-bottom: 1px solid var(--color-border);
+    transition: border-color 0.2s ease;
+}
+
+#skills-section .container {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    gap: 0;
 }
 
-.header-left {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
+.skill-card {
+    border: 1px solid var(--color-border);
+    padding: 20px;
+    flex: 1;
+    transition: border-color 0.2s ease;
 }
 
-.header-right {
-    font-size: 11px;
-    color: #666;
+.skill-card + .skill-card {
+    border-left: none;
 }
 
-.title-block {
-    margin-bottom: 50px;
-}
-
-.name {
-    font-size: 48px;
-    font-weight: bold;
-    letter-spacing: 8px;
-    margin-bottom: 10px;
-}
-
-.subtitle {
+.skill-card-header {
+    font-family: "IBM Plex Sans", sans-serif;
     font-size: 12px;
-    color: #888;
-    text-transform: uppercase;
-    letter-spacing: 3px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--color-text);
+    padding-bottom: 15px;
 }
 
-.section-title {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-    color: #888;
-    border-bottom: 1px solid #222;
-    padding-bottom: 10px;
+.skill-list {
+    list-style: none;
 }
 
-.about {
-    margin-bottom: 50px;
-    max-width: 800px;
+.skill-item {
+    margin-bottom: 10px;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 15px;
+    color: var(--color-text);
 }
 
-.about p {
-    margin-bottom: 15px;
-    color: #b0b0b0;
+.skill-item:last-child {
+    margin-bottom: 0;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 50px;
-    background: #0f0f0f;
+
+/* === Projects === */
+
+#projects-section {
+    font-size: 16px;
 }
 
-th {
-    background: #1a1a1a;
-    text-align: left;
-    padding: 12px 15px;
-    font-weight: normal;
-    text-transform: uppercase;
-    font-size: 11px;
-    letter-spacing: 1px;
-    border: 1px solid #222;
-    color: #888;
+.projects-title {
+    border-bottom: 1px solid var(--color-border);
+    transition: border-color 0.2s ease;
 }
 
-td {
-    padding: 12px 15px;
-    border: 1px solid #222;
-    color: #d0d0d0;
+.projects-title .container {
+    padding-top: 15px;
+    padding-bottom: 15px;
 }
 
-tr:hover {
-    background: #151515;
+.project-card {
+    border-bottom: 1px solid var(--color-border);
+    transition: border-color 0.2s ease;
 }
 
-.status {
-    display: inline-block;
-    padding: 2px 8px;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.status.active {
-    color: #4ade80;
-}
-
-.status.building {
-    color: #fbbf24;
-}
-
-.status.archived {
-    color: #666;
-}
-
-.color-bar {
-    height: 20px;
-    display: flex;
-    margin-top: 60px;
-}
-
-.color-bar div {
-    flex: 1
-}
-
-.footer {
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid #222;
-    font-size: 10px;
-    color: #555;
+.project-card .container {
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-top: 25px;
+    padding-bottom: 25px;
 }
 
-.version {
-    background: #1a1a1a;
+.project-description {
+    flex: 1;
+}
+
+.project-description p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--color-text-muted);
+    transition: color 0.2s ease;
+}
+
+h3 a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+h3 a:hover {
+    text-decoration: underline;
+}
+
+.project-technologies {
+    display: flex;
+    flex-shrink: 0;
+    align-items: flex-start;
+}
+
+.project-technologies > span {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    max-width: 280px;
+}
+
+.project-technologies span span {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    background-color: black;
+    color: white;
     padding: 4px 10px;
-    border: 1px solid #333;
+    white-space: nowrap;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    max-width: 280px;
+}
+
+.tech-tags span {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    background-color: var(--color-tag-bg);
+    color: var(--color-tag-text);
+    padding: 4px 10px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }

@@ -1,0 +1,161 @@
+/* === layout.css === */
+
+
+/* === Container === */
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+
+/* === Header === */
+
+header {
+    font-size: 14px;
+    font-weight: 300;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-bg);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.header-title {
+    font-size: 14px;
+    font-family: "IBM Plex Sans", sans-serif;
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.header-title span {
+    font-weight: 300;
+}
+
+
+/* === Nav === */
+
+.header-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header-nav .nav-link {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    color: var(--color-text-muted);
+    transition: color 0.2s ease;
+}
+
+.header-nav .nav-link:hover,
+.header-nav .nav-link.active {
+    color: var(--color-text);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* === Dynamic Data (clock + weather) === */
+
+.dynamic-data {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin-left: auto;
+}
+
+#clock,
+#weather {
+    display: inline;
+    white-space: nowrap;
+}
+
+
+/* === Theme Toggle === */
+
+.theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    color: var(--color-text-muted);
+    padding: 0;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.theme-toggle:hover {
+    color: var(--color-text);
+}
+
+
+/* === Social Links === */
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+    color: var(--color-text);
+}
+
+.icon-btn svg {
+    display: block;
+}
+
+
+/* === Footer === */
+
+footer {
+    font-size: 12px;
+    font-weight: 300;
+    font-family: "IBM Plex Mono", monospace;
+    border-top: 1px solid var(--color-border);
+    background-color: var(--color-bg);
+    color: var(--color-text-muted);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+footer a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

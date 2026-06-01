@@ -1,0 +1,121 @@
+/* === base.css === */
+
+/* === Custom Properties === */
+
+:root {
+    --color-bg: #ffffff;
+    --color-bg-secondary: #f7f7f5;
+    --color-text: #000000;
+    --color-text-muted: #555555;
+    --color-border: #000000;
+    --color-border-subtle: #dddddd;
+    --color-tag-bg: #000000;
+    --color-tag-text: #ffffff;
+    --color-link: #000000;
+    --transition-theme: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+[data-theme="dark"] {
+    --color-bg: #0e0e0e;
+    --color-bg-secondary: #1a1a1a;
+    --color-text: #e8e8e8;
+    --color-text-muted: #888888;
+    --color-border: #333333;
+    --color-border-subtle: #222222;
+    --color-tag-bg: #e8e8e8;
+    --color-tag-text: #0e0e0e;
+    --color-link: #e8e8e8;
+}
+
+
+/* === Reset === */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* === Base === */
+
+html {
+    background-color: var(--color-bg);
+    transition: var(--transition-theme);
+}
+
+body {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 16px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    transition: var(--transition-theme);
+}
+
+
+/* === Typography === */
+
+h1, h2, h3, h4,
+.header-title, li {
+    font-family: "IBM Plex Sans", sans-serif;
+    color: var(--color-text);
+}
+
+h1 {
+    font-weight: 800;
+    font-size: 96px;
+    line-height: 1;
+    margin: 12px 0;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+h4 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding-bottom: 15px;
+}
+
+strong {
+    font-weight: 700;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+li:last-child {
+    margin-bottom: 0;
+}
+
+a {
+    color: var(--color-link);
+    transition: var(--transition-theme);
+}
+
+.icon-stroke svg {
+    fill: none;
+    stroke: currentColor;
+}
+
+.icon-fill svg {
+    fill: currentColor;
+    stroke: none;
+}
