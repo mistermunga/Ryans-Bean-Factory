@@ -13,8 +13,9 @@ import java.time.LocalDateTime;
 public class BlogPost {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.SEQUENCE)
-    private Long blogID;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(columnDefinition = "INTEGER")
+    private Integer blogID;
 
     @Enumerated(EnumType.STRING)
     @Column(name = "blog_type", nullable = false)
@@ -33,10 +34,10 @@ public class BlogPost {
     private String blogContent;
 
     @CreationTimestamp
-    @Column(name = "blog_date", updatable = false)
+    @Column(name = "blog_date", updatable = false, columnDefinition = "TIMESTAMP")
     private LocalDateTime blogDate;
 
-    @Column(name = "published", nullable = false)
+    @Column(name = "published", nullable = false, columnDefinition = "BOOLEAN")
     private boolean published = false;
 
 }
