@@ -1,5 +1,6 @@
 package xyz.ryansbeanfactory.controller;
 
+import xyz.ryansbeanfactory.controller.weather.WeatherUpdater;
 import xyz.ryansbeanfactory.entity.BlogPost;
 import xyz.ryansbeanfactory.service.BlogService;
 import org.springframework.stereotype.Controller;
@@ -15,14 +16,19 @@ import java.util.List;
 public class BlogController {
 
     private final BlogService blogService;
+    private final WeatherUpdater weatherUpdater;
 
-    public BlogController(BlogService blogService) {
+    public BlogController(BlogService blogService,  WeatherUpdater weatherUpdater) {
         this.blogService = blogService;
+        this.weatherUpdater = weatherUpdater;
     }
 
     @GetMapping
     public String blogList(Model model) {
         List<BlogPost> posts = blogService.getAllPublished();
+
+        model.addAttribute("currentPage", "blog");
+        weatherUpdater.addWeatherToModel(model);
 
         model.addAttribute("pageTitle", "BLOG — RYAN'S BEAN FACTORY");
         model.addAttribute("posts", posts);
@@ -37,7 +43,11 @@ public class BlogController {
         BlogPost post = blogService.getBySlug(slug)
                 .orElseThrow(() -> new RuntimeException("Post not found: " + slug));
 
+        model.addAttribute("currentPage", "blog");
+
         String renderedContent = blogService.renderMarkdown(post.getBlogContent());
+
+        weatherUpdater.addWeatherToModel(model);
 
         model.addAttribute("pageTitle", post.getBlogTitle() + " — RYAN'S BEAN FACTORY");
         model.addAttribute("post", post);
