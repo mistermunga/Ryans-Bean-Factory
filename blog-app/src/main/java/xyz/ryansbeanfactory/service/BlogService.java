@@ -2,7 +2,7 @@ package xyz.ryansbeanfactory.service;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import xyz.ryansbeanfactory.BlogRepository;
+import xyz.ryansbeanfactory.repository.BlogRepository;
 import xyz.ryansbeanfactory.entity.BlogPost;
 
 import org.commonmark.node.Node;

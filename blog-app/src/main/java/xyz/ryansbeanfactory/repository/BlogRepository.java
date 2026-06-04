@@ -1,4 +1,4 @@
-package xyz.ryansbeanfactory;
+package xyz.ryansbeanfactory.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import xyz.ryansbeanfactory.entity.BlogPost;
