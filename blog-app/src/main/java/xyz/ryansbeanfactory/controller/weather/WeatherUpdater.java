@@ -1,6 +1,7 @@
 package xyz.ryansbeanfactory.controller.weather;
 
 import org.springframework.stereotype.Component;
+import org.springframework.ui.Model;
 
 import java.net.URI;
 import java.net.URISyntaxException;
@@ -101,6 +102,20 @@ public class WeatherUpdater {
         int end = json.indexOf(',', start);
         if (end == -1) end = json.indexOf('}', start);
         return Integer.parseInt(json.substring(start, end).trim());
+    }
+
+    public void addWeatherToModel(Model model) {
+        WeatherData weather = getWeather();
+        if (weather != null) {
+            String weatherString = String.format(
+                    "%s %.0f°C",
+                    weather.weatherSymbol(),
+                    weather.temperature()
+            );
+            model.addAttribute("weather", weatherString);
+        } else {
+            model.addAttribute("weather", "—");
+        }
     }
 
     public record WeatherData(float temperature, String weatherSymbol, Instant timestamp) {
