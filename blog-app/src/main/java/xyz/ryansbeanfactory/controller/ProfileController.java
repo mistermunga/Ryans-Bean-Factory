@@ -29,6 +29,8 @@ public class ProfileController {
     @GetMapping("/")
     public String profile(Model model) {
 
+        model.addAttribute("currentPage", "profile");
+
         model.addAttribute("skillCategories", List.of(
                 new SkillCategory("LANGUAGES", List.of(
                         "Java", "Python", "SQL", "C / C++", "Prolog"
@@ -71,17 +73,7 @@ public class ProfileController {
                 )
         ));
 
-        WeatherUpdater.WeatherData weather = weatherUpdater.getWeather();
-        if (weather != null) {
-            String weatherString = String.format(
-                    "%s %.0f°C",
-                    weather.weatherSymbol(),
-                    weather.temperature()
-            );
-            model.addAttribute("weather", weatherString);
-        } else {
-            model.addAttribute("weather", "—");
-        }
+        weatherUpdater.addWeatherToModel(model);
 
         return "profile";
     }
