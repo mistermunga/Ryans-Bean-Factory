@@ -30,10 +30,7 @@ public class BlogController {
         model.addAttribute("currentPage", "blog");
         weatherUpdater.addWeatherToModel(model);
 
-        model.addAttribute("pageTitle", "BLOG — RYAN'S BEAN FACTORY");
         model.addAttribute("posts", posts);
-        model.addAttribute("footerText", "© 2026 RYAN MUNGA — RYANSBEANFACTORY.XYZ");
-        model.addAttribute("buildVersion", "BUILD 0.0.2-SNAPSHOT");
 
         return "blog/list";
     }
@@ -49,11 +46,8 @@ public class BlogController {
 
         weatherUpdater.addWeatherToModel(model);
 
-        model.addAttribute("pageTitle", post.getBlogTitle() + " — RYAN'S BEAN FACTORY");
         model.addAttribute("post", post);
         model.addAttribute("renderedContent", renderedContent);
-        model.addAttribute("footerText", "© 2026 RYAN MUNGA — RYANSBEANFACTORY.XYZ");
-        model.addAttribute("buildVersion", "BUILD 0.0.2-SNAPSHOT");
 
         return "blog/post";
     }
