@@ -34,18 +34,7 @@ public class BlogService {
     }
 
     public String renderMarkdown(String markdown) {
-        // Normalise line endings, then ensure paragraph breaks
-        String normalised = markdown
-                .replace("\r\n", "\n")   // Windows → Unix
-                .replace("\r", "\n")     // old Mac → Unix
-                .replaceAll("\n{2,}", "\n\n")  // collapse excess blanks
-                .replace("\n\n", "\n\n");  // (no-op, just for clarity)
-
-        if (!normalised.contains("\n\n")) {
-            normalised = normalised.replace("\n", "\n\n");
-        }
-
-        Node document = parser.parse(normalised);
+        Node document = parser.parse(markdown);
         return htmlRenderer.render(document);
     }
 }
