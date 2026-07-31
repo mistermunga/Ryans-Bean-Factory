@@ -23,6 +23,10 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
+processResources {
+    from project(':shared').sourceSets.main.resources
+}
+
 tasks.named('test') {
     useJUnitPlatform()
     systemProperty 'spring.test.context.cache.maxSize', '1'
